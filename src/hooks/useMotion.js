@@ -5,8 +5,11 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 /** Desktop breakpoint — matches reference design threshold for tilt/magnet features. */
 const BP_DESKTOP = 900;
 
-/** Minimum scroll distance for pin features to activate — prevents pin on very short pages. */
-const MIN_SCROLL_FOR_PIN = 1200;
+/** Scroll distance (px) the Stage section is pinned for — shared between pin and zoom triggers. */
+const STAGE_PIN_DISTANCE = 2400;
+
+/** Scroll distance (px) the Journey section is pinned for. */
+const JOURNEY_PIN_DISTANCE = 2800;
 
 /**
  * Orchestrates every GSAP animation on the landing page.
@@ -36,7 +39,6 @@ export default function useMotion(rootRef, prefersReducedMotion, lenisRef, optio
     // Computed once per effect — intentional: reference design evaluates at page load.
     // Resize from narrow→wide doesn't activate tilt/magnet (acceptable trade-off).
     const wide = window.innerWidth > BP_DESKTOP;
-    const scrolls = document.documentElement.scrollHeight - window.innerHeight > MIN_SCROLL_FOR_PIN;
     const cleanups = [];
     let cancelled = false;
 
@@ -509,11 +511,11 @@ export default function useMotion(rootRef, prefersReducedMotion, lenisRef, optio
       /* ──────────────────────────────────────────────
          R. Stage Pin + Zoom (desktop only)
          ────────────────────────────────────────────── */
-      if (wide && scrolls && stageEl) {
+      if (wide && stageEl) {
         ScrollTrigger.create({
           trigger: ".stage",
           start: "center center",
-          end: "+=2400",
+          end: `+=${STAGE_PIN_DISTANCE}`,
           pin: true,
           pinSpacing: true,
           anticipatePin: 1,
@@ -522,6 +524,11 @@ export default function useMotion(rootRef, prefersReducedMotion, lenisRef, optio
             optionsRef.current.onStagePhase?.(i);
           },
           onToggle: (st) => {
+            // Sync final phase before propagating unpin so auto-advance resumes from correct phase
+            if (!st.isActive) {
+              const finalPhase = Math.min(3, Math.floor(st.progress * 4));
+              optionsRef.current.onStagePhase?.(finalPhase);
+            }
             optionsRef.current.onStagePinToggle?.(st.isActive);
           },
         });
@@ -535,7 +542,7 @@ export default function useMotion(rootRef, prefersReducedMotion, lenisRef, optio
             scrollTrigger: {
               trigger: ".stage",
               start: "center center",
-              end: "+=2400",
+              end: `+=${STAGE_PIN_DISTANCE}`,
               scrub: true,
             },
           },
@@ -546,12 +553,12 @@ export default function useMotion(rootRef, prefersReducedMotion, lenisRef, optio
          S. Journey Pin + Timeline
          ────────────────────────────────────────────── */
       const journeyEl = root.querySelector(".journey");
-      if (journeyEl && wide && scrolls) {
+      if (journeyEl && wide) {
         const jt = gsap.timeline({
           scrollTrigger: {
             trigger: ".journey",
             start: "top top",
-            end: "+=2800",
+            end: `+=${JOURNEY_PIN_DISTANCE}`,
             pin: true,
             pinSpacing: true,
             scrub: 0.8,
@@ -573,7 +580,9 @@ export default function useMotion(rootRef, prefersReducedMotion, lenisRef, optio
           .fromTo(".c3", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.3 }, 2.0)
           .fromTo(".j-bar", { scaleX: 0 }, { scaleX: 1, ease: "none", duration: 2.5 }, 0);
       } else if (journeyEl) {
-        // Mobile fallback: simple parallax on outer image
+        // Mobile fallback: no pin — show c2/c3 (hidden by inline opacity:0 for desktop timeline)
+        gsap.set([".c2", ".c3"], { opacity: 1, y: 0 });
+        gsap.set(".j-bar", { scaleX: 1 });
         gsap.fromTo(
           ".j-out",
           { scale: 1.15 },
