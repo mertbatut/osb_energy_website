@@ -1,0 +1,813 @@
+{
+  "projects": [
+    {
+      "id": "3",
+      "title": "IŞIKSOY TEKSTIL RES 3-4-5",
+      "place": "Balya",
+      "type": "RES",
+      "text": [
+        "Işıksoy Tekstil adına OSB Energy Türkiye olarak Balıkesir Balya bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 3 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir. Işıksoy Balya RES projesi 18.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 6.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=3&productName=I%C5%9EIKSOY%20TEKSTIL%20RES%203-4-5",
+      "image": "assets/proje-3.webp",
+      "gallery": [
+        "assets/proje-3-0.webp",
+        "assets/proje-3-1.webp",
+        "assets/proje-3-2.webp",
+        "assets/proje-3-3.webp",
+        "assets/proje-3-4.webp",
+        "assets/proje-3-5.webp",
+        "assets/proje-3-6.webp",
+        "assets/proje-3-7.webp",
+        "assets/proje-3-8.webp"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "IŞIKSOY TEKSTIL RES-1",
+      "place": "Savaştepe",
+      "type": "RES",
+      "text": [
+        "Işıksoy Tekstil adına OSB Energy Türkiye olarak Balıkesir Savaştepe bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 4.8 MW Nordex N-133 Rüzgar Türbini modeli tercih edilmiştir. Işıksoy Savaştepe RES projesi 24.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 8.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=4&productName=I%C5%9EIKSOY%20TEKSTIL%20RES-1",
+      "image": "assets/proje-4.webp",
+      "gallery": [
+        "assets/proje-4-0.webp",
+        "assets/proje-4-1.webp",
+        "assets/proje-4-2.webp",
+        "assets/proje-4-3.webp",
+        "assets/proje-4-4.webp",
+        "assets/proje-4-5.webp",
+        "assets/proje-4-6.webp",
+        "assets/proje-4-7.webp",
+        "assets/proje-4-8.webp"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "IŞIKSOY TEKSTIL RES-2",
+      "place": "Altıeylül",
+      "type": "RES",
+      "text": [
+        "Işıksoy Tekstil adına OSB Energy Türkiye olarak Balıkesir Altıeylül bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir. Işıksoy Savaştepe RES projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=5&productName=I%C5%9EIKSOY%20TEKSTIL%20RES-2",
+      "image": "assets/proje-5.webp",
+      "gallery": [
+        "assets/proje-5-0.webp",
+        "assets/proje-5-1.webp",
+        "assets/proje-5-2.webp",
+        "assets/proje-5-3.webp",
+        "assets/proje-5-4.webp",
+        "assets/proje-5-5.webp",
+        "assets/proje-5-6.webp",
+        "assets/proje-5-7.webp",
+        "assets/proje-5-8.webp"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "BALCIOĞLU GRUP RES-1",
+      "place": "Altıeylül",
+      "type": "RES",
+      "text": [
+        "Balcıoğlu Grup adına OSB Energy Türkiye olarak Balıkesir Altıeylül bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir. Balcıoğlu Altıeylül RES projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=6&productName=BALCIO%C4%9ELU%20GRUP%20RES-1",
+      "image": "assets/proje-6.webp",
+      "gallery": [
+        "assets/proje-6-0.webp",
+        "assets/proje-6-1.webp",
+        "assets/proje-6-2.webp",
+        "assets/proje-6-3.webp",
+        "assets/proje-6-4.webp",
+        "assets/proje-6-5.webp",
+        "assets/proje-6-6.webp",
+        "assets/proje-6-7.webp",
+        "assets/proje-6-8.webp"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "SÜMER PLASTIK RES-1",
+      "place": "Susurluk",
+      "type": "RES",
+      "text": [
+        "Muharrem Akyıldız/ Sümer Plastik adına OSB Energy Türkiye olarak Balıkesir Susurluk bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir. Sümer Plastik Dumanköy RES projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=7&productName=S%C3%9CMER%20PLASTIK%20RES-1",
+      "image": "assets/proje-7.webp",
+      "gallery": [
+        "assets/proje-7-0.webp",
+        "assets/proje-7-1.webp",
+        "assets/proje-7-2.webp",
+        "assets/proje-7-3.webp",
+        "assets/proje-7-4.webp",
+        "assets/proje-7-5.webp",
+        "assets/proje-7-6.webp",
+        "assets/proje-7-7.webp",
+        "assets/proje-7-8.webp"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "KÖFTECİ YUSUF RES-1",
+      "place": "Susurluk",
+      "type": "RES",
+      "text": [
+        "Köfteci Yusuf adına OSB Energy Türkiye olarak Balıkesir Susurluk bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir.",
+        "Köfteci Yusuf Asmalıdere-1 projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=8&productName=K%C3%96FTEC%C4%B0%20YUSUF%20RES-1",
+      "image": "assets/proje-8.webp",
+      "gallery": [
+        "assets/proje-8-0.webp",
+        "assets/proje-8-1.webp",
+        "assets/proje-8-2.webp",
+        "assets/proje-8-3.webp",
+        "assets/proje-8-4.webp",
+        "assets/proje-8-5.webp"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "KÖFTECİ YUSUF RES-2",
+      "place": "Susurluk",
+      "type": "RES",
+      "text": [
+        "Köfteci Yusuf adına OSB Energy Türkiye olarak Balıkesir Susurluk bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir.",
+        "Köfteci Yusuf Asmalıdere-2 projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=9&productName=K%C3%96FTEC%C4%B0%20YUSUF%20RES-2",
+      "image": "assets/proje-9.webp",
+      "gallery": [
+        "assets/proje-9-0.webp",
+        "assets/proje-9-1.webp",
+        "assets/proje-9-2.webp",
+        "assets/proje-9-3.webp",
+        "assets/proje-9-4.webp",
+        "assets/proje-9-5.webp"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "KÖFTECİ YUSUF RES-3",
+      "place": "Susurluk",
+      "type": "RES",
+      "text": [
+        "Köfteci Yusuf adına OSB Energy Türkiye olarak Balıkesir Susurluk bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 7 MW Nordex N-163 Rüzgar Türbini modeli tercih edilmiştir.",
+        "Köfteci Yusuf Asmalıdere-3 projesi 40.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 14.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=10&productName=K%C3%96FTEC%C4%B0%20YUSUF%20RES-3",
+      "image": "assets/proje-10.webp",
+      "gallery": [
+        "assets/proje-10-0.webp",
+        "assets/proje-10-1.webp",
+        "assets/proje-10-2.webp",
+        "assets/proje-10-3.webp",
+        "assets/proje-10-4.webp",
+        "assets/proje-10-5.webp",
+        "assets/proje-10-6.webp",
+        "assets/proje-10-7.webp",
+        "assets/proje-10-8.webp"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "KÖFTECİ YUSUF RES-4",
+      "place": "Susurluk",
+      "type": "RES",
+      "text": [
+        "Köfteci Yusuf adına OSB Energy Türkiye olarak Balıkesir Susurluk bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir.",
+        "Köfteci Yusuf Asmalıdere-4 projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=11&productName=K%C3%96FTEC%C4%B0%20YUSUF%20RES-4",
+      "image": "assets/proje-11.webp",
+      "gallery": [
+        "assets/proje-11-0.webp",
+        "assets/proje-11-1.webp",
+        "assets/proje-11-2.webp",
+        "assets/proje-11-3.webp",
+        "assets/proje-11-4.webp",
+        "assets/proje-11-5.webp"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "KÖFTECİ YUSUF RES-5",
+      "place": "Susurluk",
+      "type": "RES",
+      "text": [
+        "Köfteci Yusuf adına OSB Energy Türkiye olarak Balıkesir Susurluk bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir.",
+        "Köfteci Yusuf Asmalıdere-5 projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=12&productName=K%C3%96FTEC%C4%B0%20YUSUF%20RES-5",
+      "image": "assets/proje-12.webp",
+      "gallery": [
+        "assets/proje-12-0.webp",
+        "assets/proje-12-1.webp",
+        "assets/proje-12-2.webp",
+        "assets/proje-12-3.webp",
+        "assets/proje-12-4.webp",
+        "assets/proje-12-5.webp"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "KÖFTECİ YUSUF RES-6",
+      "place": "Susurluk",
+      "type": "RES",
+      "text": [
+        "Köfteci Yusuf adına OSB Energy Türkiye olarak Balıkesir Susurluk bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir.",
+        "Köfteci Yusuf Ömerköy-1 projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=13&productName=K%C3%96FTEC%C4%B0%20YUSUF%20RES-6",
+      "image": "assets/proje-13.webp",
+      "gallery": [
+        "assets/proje-13-0.webp",
+        "assets/proje-13-1.webp",
+        "assets/proje-13-2.webp",
+        "assets/proje-13-3.webp",
+        "assets/proje-13-4.webp",
+        "assets/proje-13-5.webp",
+        "assets/proje-13-6.webp",
+        "assets/proje-13-7.webp",
+        "assets/proje-13-8.webp"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "KÖFTECİ YUSUF RES-7",
+      "place": "Susurluk",
+      "type": "RES",
+      "text": [
+        "Köfteci Yusuf adına OSB Energy Türkiye olarak Balıkesir Susurluk bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini tercih edilmiştir.",
+        "Köfteci Yusuf Ömerköy-2 projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=14&productName=K%C3%96FTEC%C4%B0%20YUSUF%20RES-7",
+      "image": "assets/proje-14.webp",
+      "gallery": [
+        "assets/proje-14-0.webp",
+        "assets/proje-14-1.webp",
+        "assets/proje-14-2.webp",
+        "assets/proje-14-3.webp",
+        "assets/proje-14-4.webp",
+        "assets/proje-14-5.webp"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "KÖFTECİ YUSUF RES-8",
+      "place": "Susurluk",
+      "type": "RES",
+      "text": [
+        "Köfteci Yusuf adına OSB Energy Türkiye olarak Balıkesir Susurluk bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini tercih edilmiştir.",
+        "Köfteci Yusuf Ömerköy-3 projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=15&productName=K%C3%96FTEC%C4%B0%20YUSUF%20RES-8",
+      "image": "assets/proje-15.webp",
+      "gallery": [
+        "assets/proje-15-0.webp",
+        "assets/proje-15-1.webp",
+        "assets/proje-15-2.webp",
+        "assets/proje-15-3.webp",
+        "assets/proje-15-4.webp",
+        "assets/proje-15-5.webp"
+      ]
+    },
+    {
+      "id": "16",
+      "title": "ELYAF RES-1",
+      "place": "Susurluk",
+      "type": "RES",
+      "text": [
+        "Elyaf Tekstil adına OSB Energy Türkiye olarak Balıkesir Susurluk bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir.",
+        "Elyaf RES Dumanköy projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=16&productName=ELYAF%20RES-1",
+      "image": "assets/proje-16.webp",
+      "gallery": [
+        "assets/proje-16-0.webp",
+        "assets/proje-16-1.webp",
+        "assets/proje-16-2.webp",
+        "assets/proje-16-3.webp",
+        "assets/proje-16-4.webp",
+        "assets/proje-16-5.webp",
+        "assets/proje-16-6.webp",
+        "assets/proje-16-7.webp",
+        "assets/proje-16-8.webp"
+      ]
+    },
+    {
+      "id": "17",
+      "title": "ELYAF RES-2",
+      "place": "Havran",
+      "type": "RES",
+      "text": [
+        "Elyaf Tekstil adına OSB Energy Türkiye olarak Balıkesir Havran bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir.",
+        "Elyaf RES Kobaklar projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=17&productName=ELYAF%20RES-2",
+      "image": "assets/proje-17.webp",
+      "gallery": [
+        "assets/proje-17-0.webp",
+        "assets/proje-17-1.webp",
+        "assets/proje-17-2.webp",
+        "assets/proje-17-3.webp",
+        "assets/proje-17-4.webp",
+        "assets/proje-17-5.webp"
+      ]
+    },
+    {
+      "id": "18",
+      "title": "ALUÇLAR RES-1",
+      "place": "Balya",
+      "type": "RES",
+      "text": [
+        "Aluçlar Brode ve İnşaat adına OSB Energy Türkiye olarak Balıkesir Balya bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 3 MW Enercon Rüzgar Türbini modeli tercih edilmiştir.",
+        "Aluçlar RES Göktepe projesi 18.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 6.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=18&productName=ALU%C3%87LAR%20RES-1",
+      "image": "assets/proje-18.webp",
+      "gallery": [
+        "assets/proje-18-0.webp",
+        "assets/proje-18-1.webp",
+        "assets/proje-18-2.webp",
+        "assets/proje-18-3.webp",
+        "assets/proje-18-4.webp",
+        "assets/proje-18-5.webp"
+      ]
+    },
+    {
+      "id": "19",
+      "title": "ARINÇ RES-1",
+      "place": "Balya",
+      "type": "RES",
+      "text": [
+        "Arınç Grup adına OSB Energy Türkiye olarak Balıkesir Balya bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir.",
+        "Arınç RES Habipler projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=19&productName=ARIN%C3%87%20RES-1",
+      "image": "assets/proje-19.webp",
+      "gallery": [
+        "assets/proje-19-0.webp",
+        "assets/proje-19-1.webp",
+        "assets/proje-19-2.webp",
+        "assets/proje-19-3.webp",
+        "assets/proje-19-4.webp",
+        "assets/proje-19-5.webp",
+        "assets/proje-19-6.webp",
+        "assets/proje-19-7.webp",
+        "assets/proje-19-8.webp"
+      ]
+    },
+    {
+      "id": "20",
+      "title": "AYMES RES-1",
+      "place": "Balya",
+      "type": "RES",
+      "text": [
+        "Aymes Tekstil adına OSB Energy Türkiye olarak Balıkesir Balya bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir.",
+        "Aymes RES Habipler projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=20&productName=AYMES%20RES-1",
+      "image": "assets/proje-20.webp",
+      "gallery": [
+        "assets/proje-20-0.webp",
+        "assets/proje-20-1.webp",
+        "assets/proje-20-2.webp",
+        "assets/proje-20-3.webp",
+        "assets/proje-20-4.webp",
+        "assets/proje-20-5.webp"
+      ]
+    },
+    {
+      "id": "21",
+      "title": "AYYILDIZ RES-2",
+      "place": "Soma",
+      "type": "RES",
+      "text": [
+        "Ayyıldız Tekstil adına OSB Energy Türkiye olarak Manisa Soma bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 2.5 MW Nordex Rüzgar Türbini modeli tercih edilmiştir.",
+        "Ayyıldız RES-2 projesi 15.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 4.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=21&productName=AYYILDIZ%20RES-2",
+      "image": "assets/proje-21.webp",
+      "gallery": []
+    },
+    {
+      "id": "22",
+      "title": "MERKO RES-1",
+      "place": "Soma",
+      "type": "RES",
+      "text": [
+        "Merko Tekstil adına OSB Energy Türkiye olarak Manisa Soma bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 2.5 MW Nordex Rüzgar Türbini modeli tercih edilmiştir.",
+        "Merko RES-1 projesi 15.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 4.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=22&productName=MERKO%20RES-1",
+      "image": "assets/proje-22.webp",
+      "gallery": []
+    },
+    {
+      "id": "23",
+      "title": "GÜRKAN RES",
+      "place": "Lapseki",
+      "type": "RES",
+      "text": [
+        "Gürkan Brode adına OSB Energy Türkiye olarak Çanakkale Lapseki bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir.",
+        "Gürkan RES-1 projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=23&productName=G%C3%9CRKAN%20RES",
+      "image": "assets/proje-23.webp",
+      "gallery": []
+    },
+    {
+      "id": "24",
+      "title": "ÖZÜÇEL RES-1",
+      "place": "Lapseki",
+      "type": "RES",
+      "text": [
+        "Özüçel Tekstil adına OSB Energy Türkiye olarak Çanakkale Lapseki bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 1 MW EWT Rüzgar Türbini modeli tercih edilmiştir.",
+        "Özüçel RES-1 projesi 6.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 2.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=24&productName=%C3%96Z%C3%9C%C3%87EL%20RES-1",
+      "image": "assets/proje-24.webp",
+      "gallery": []
+    },
+    {
+      "id": "25",
+      "title": "ÖZÜÇEL RES-2",
+      "place": "Lapseki",
+      "type": "RES",
+      "text": [
+        "Özüçel Tekstil adına OSB Energy Türkiye olarak Çanakkale Lapseki bölgesinde geliştirdiğimiz Rüzgar Enerji Santrali projemizde 1 adet 2 MW Leitwind Rüzgar Türbini modeli tercih edilmiştir.",
+        "Özüçel RES-2 projesi 12.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 4.000 CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=25&productName=%C3%96Z%C3%9C%C3%87EL%20RES-2",
+      "image": "assets/proje-25.webp",
+      "gallery": []
+    },
+    {
+      "id": "26",
+      "title": "MM GRAPHIA GES",
+      "place": "Tire",
+      "type": "GES",
+      "text": [
+        "MM Graphia Karton A.Ş adına OSB Energy Türkiye olarak İzmir Tire bölgesinde geliştirdiğimiz hibrit Güneş Enerji Santrali projemiz 1.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 500 ton CO2 salınımını azaltacaktır."
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=26&productName=MM%20GRAPHIA%20GES",
+      "image": "assets/proje-26.webp",
+      "gallery": [
+        "assets/proje-26-0.webp",
+        "assets/proje-26-1.webp",
+        "assets/proje-26-2.webp",
+        "assets/proje-26-3.webp",
+        "assets/proje-26-4.webp",
+        "assets/proje-26-5.webp",
+        "assets/proje-26-6.webp"
+      ]
+    },
+    {
+      "id": "27",
+      "title": "AYYILDIZ TEKSTİL GES",
+      "place": "Çerkezköy",
+      "type": "GES",
+      "text": [
+        "Ayyıldız Tekstil adına OSB Energy Türkiye olarak Tekirdağ Çerkezköy bölgesinde geliştirdiğimiz hibrit Rüzgar Ve Güneş Enerji Santrali projemiz 20.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 6.000 ton CO2 salınımını azaltacaktır"
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=27&productName=AYYILDIZ%20TEKST%C4%B0L%20GES",
+      "image": "assets/proje-27.webp",
+      "gallery": [
+        "assets/proje-27-0.webp",
+        "assets/proje-27-1.webp",
+        "assets/proje-27-2.webp",
+        "assets/proje-27-3.webp"
+      ]
+    },
+    {
+      "id": "28",
+      "title": "IŞIKSOY TEKSTİL GES",
+      "place": "Şanlıurfa",
+      "type": "GES",
+      "text": [
+        "Işıksoy Tekstil adına OSB Energy Türkiye olarak Şanlıurfa OSB bölgesinde geliştirdiğimiz Güneş Enerji Santrali projemiz 8.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 4.000 ton CO2 salınımını azaltacaktır"
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=28&productName=I%C5%9EIKSOY%20TEKST%C4%B0L%20GES",
+      "image": "assets/proje-28.webp",
+      "gallery": [
+        "assets/proje-28-0.webp",
+        "assets/proje-28-1.webp",
+        "assets/proje-28-2.webp",
+        "assets/proje-28-3.webp",
+        "assets/proje-28-4.webp",
+        "assets/proje-28-5.webp"
+      ]
+    },
+    {
+      "id": "1",
+      "title": "AYYILDIZ RES-1",
+      "place": "Çerkezköy",
+      "type": "RES",
+      "text": [
+        "Ayyıldız RES & GES adına OSB Energy Türkiye olarak Tekirdağ Çerkezköy bölgesinde geliştirdiğimiz hibrit Rüzgar Ve Güneş Enerji Santrali projemiz 20.000 hanenin yıllık enerji ihtiyacını karşılayacak ve yılda 6.000 ton CO2 salınımını azaltacaktır"
+      ],
+      "source": "https://osbenergy.com.tr/ProductDetails?id=1&productName=AYYILDIZ%20RES-1",
+      "image": "assets/proje-1.webp",
+      "gallery": [
+        "assets/proje-1-0.webp",
+        "assets/proje-1-1.webp",
+        "assets/proje-1-2.webp",
+        "assets/proje-1-3.webp",
+        "assets/proje-1-4.webp",
+        "assets/proje-1-5.webp",
+        "assets/proje-1-6.webp",
+        "assets/proje-1-7.webp",
+        "assets/proje-1-8.webp"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "title": "Hakkımızda",
+      "text": [
+        "OSB Enerji Türkiye, OSB İnternational’ın bir parçası olarak 7 yıldır faaliyetlerini Türkiye’de sürdürmektedir. Türkiye’nin alanında en iyi yönetici kadrosunu bünyesine katmıştır. Bu kadrolarla beraber Yenilenebilir Enerji Santralleri için, Müşteri odaklı proje yönetimi ilkesiyle doğru mühendislik çözümleri üreten Projelere imza atmaktadır.",
+        "Güneş ve Rüzgar Enerji Santralleri projelerinde; Arazi Geliştirme, Kurulum ve Montaj, İnşaat, Enerji Nakil Hattı ile Kurulum sonrası İşletme Mühendisliği yaparak tamamlayıcı çözüm ortağı olarak faaliyet göstermekteyiz. EWT Rüzgar Türbinlerinin, Türkiye Proje Yönetim Mühendisliği firması olarak 40'tan fazla Rüzgar Enerji Santrali Projesi devreye alınmıştır. Devreye aldığımız tüm Rüzgar Enerji Santrallerinin İnşaat ve Enerji Nakil Hattı projelerinin mühendislik ve inşai imalatlarını OSB Enerji Türkiye olarak gerçekleştirdik. Son beş yılda, Türkiye’nin farklı bölgelerinde 250 Mw+ Güneş Enerji Santrali Projesi başarı ile tamamlanmıştır."
+      ],
+      "source": "https://osbenergy.com.tr/AboutUs"
+    },
+    {
+      "title": "Rüzgar Enerji Sistemleri Çözümleri",
+      "text": [
+        "Geleceğin enerjisi, doğanın gücünden gelir.",
+        "OSB Energy olarak, sürdürülebilir bir dünya hedefiyle yenilenebilir enerji alanında kapsamlı rüzgar enerji sistemleri çözümleri sunuyoruz. Proje geliştirmeden mühendislik, tedarik, lojistik, montaj ve devreye alma süreçlerine kadar her aşamada müşterilerimize entegre hizmet sağlıyoruz.",
+        "Uzmanlık Alanlarımız",
+        "• Proje Geliştirme ve Planlama: Sahadan elde edilen verilerin analiz edilmesi, rüzgar potansiyeli ölçümleri ve teknik fizibilite çalışmaları ile doğru lokasyon seçimi.",
+        "• Mühendislik ve Tasarım: Uluslararası standartlara uygun mekanik, elektrik ve inşaat mühendisliği çözümleri.",
+        "• Tedarik ve Lojistik Yönetimi: Türbin, kule, jeneratör, kanat, ankraj ve diğer ekipmanların global tedarik zincirinden sahaya güvenli ve zamanında ulaştırılması.",
+        "• Kurulum ve Devreye Alma: Tecrübeli teknik ekiplerimiz tarafından türbin montajı, bağlantı sistemleri ve devreye alma hizmetlerinin eksiksiz yürütülmesi.",
+        "• Bakım ve Teknik Destek: Uzun ömürlü ve verimli enerji üretimi için periyodik bakım, uzaktan izleme ve teknik servis hizmetleri.",
+        "Neden OSB Energy?",
+        "• Uluslararası deneyim ve teknik uzmanlık",
+        "• Avrupa standartlarında kalite anlayışı",
+        "• Proje bazlı özel mühendislik çözümleri",
+        "• Zamanında teslim ve operasyonel verimlilik",
+        "• Sürdürülebilir, çevre dostu enerji vizyonu",
+        "Rüzgar enerjisini sadece bir yatırım değil, geleceğe bırakılan temiz bir miras olarak görüyoruz.",
+        "Enerji dönüşüm yolculuğunuzda, OSB Energy olarak yanınızdayız."
+      ],
+      "source": "https://osbenergy.com.tr/a"
+    },
+    {
+      "title": "Güneş Enerji Sistemleri Çözümleri",
+      "text": [
+        "Güneş, dünyanın en güçlü ve sürdürülebilir enerji kaynağıdır.",
+        "OSB Energy olarak, temiz enerjiye geçişte işletmelere ve yatırımcılara özel güneş enerji sistemleri çözümleri sunuyoruz.",
+        "Mühendislikten kurulum ve bakım süreçlerine kadar uçtan uca hizmet anlayışımızla, yüksek verimlilik ve uzun ömürlü enerji üretimi sağlıyoruz.",
+        "Uzmanlık Alanlarımız",
+        "• Fizibilite ve Proje Tasarımı: Güneş ışınımı analizleri, arazi veya çatı uygunluk etütleri, sistem tasarımı ve yatırım fizibilitesi.",
+        "• Mühendislik ve Ekipman Tedariki: Uluslararası sertifikalara sahip paneller, inverterler, montaj sistemleri ve elektrik altyapısı.",
+        "• Kurulum ve Devreye Alma: Deneyimli teknik ekiplerimiz tarafından güvenli, hızlı ve standartlara uygun montaj süreçleri.",
+        "• Enerji İzleme ve Bakım: Uzaktan izleme sistemleri, performans raporlamaları ve düzenli bakım hizmetleriyle maksimum enerji verimi.",
+        "• Endüstriyel ve Ticari Çözümler: Fabrika, depo, AVM, otel, tarımsal işletme ve enerji yatırımcıları için ölçeklenebilir sistem çözümleri.",
+        "Neden OSB Energy?",
+        "• Yüksek verimlilik odaklı mühendislik",
+        "• Avrupa standartlarında ekipman kalitesi",
+        "• Finansal geri dönüşü güçlü projeler",
+        "• Hızlı kurulum ve profesyonel bakım",
+        "• Karbon ayak izini azaltan çevreci yaklaşım",
+        "Biz, enerjinin geleceğini güneşle şekillendiriyoruz.",
+        "OSB Energy, yenilenebilir enerji yatırımlarında güvenilir iş ortağınız."
+      ],
+      "source": "https://osbenergy.com.tr/b"
+    },
+    {
+      "title": "İnşai Proje Yönetimi ve İmalatı",
+      "text": [
+        "Yenilenebilir enerji projelerinin başarısı, güçlü bir inşai altyapı ve etkin proje yönetimi ile başlar.",
+        "OSB Energy, rüzgar ve güneş enerji santralleri başta olmak üzere tüm enerji yatırımlarında kapsamlı inşai proje yönetimi ve imalat hizmetleri sunar. Projelerimizi, uluslararası standartlar ve yerel mevzuatlara tam uyum içinde, zamanında ve bütçe doğrultusunda tamamlamayı taahhüt ederiz.",
+        "Hizmet Kapsamımız",
+        "• Saha Hazırlığı ve Altyapı Çalışmaları: Yol, platform, drenaj ve temel alanlarının saha koşullarına uygun şekilde inşası.",
+        "• Temel ve Ankraj İmalatı: Türbin, pano, trafo, inverter ve enerji odası temel sistemlerinin mühendislik hesaplarına göre uygulaması.",
+        "• Kablo Hatları ve Elektrik Altyapısı: Enerji üretim sistemleriyle entegre çalışan yeraltı kablo güzergahları, trafo merkezleri ve bağlantı yapıları.",
+        "• Montaj Alanı ve Erişim Yolları: Türbin kurulum sahaları, vinç platformları ve bakım yollarının uzun ömürlü ve güvenli şekilde inşası.",
+        "• Yapısal İmalatlar ve Binalar: Kontrol binaları, bakım atölyeleri, depo ve idari alanların mühendislik standartlarında üretimi.",
+        "Proje Yönetimi Yaklaşımımız",
+        "• Detaylı zaman planlaması ve bütçe kontrolü",
+        "• Kalite güvence sistemleri ve iş güvenliği odaklı çalışma",
+        "• Sahada sürekli teknik denetim ve koordinasyon",
+        "• Her aşamada şeffaf raporlama ve müşteri bilgilendirmesi",
+        "Neden OSB Energy?",
+        "• Deneyimli mühendislik ve saha ekipleri",
+        "• Avrupa ve Türkiye standartlarına tam uyum",
+        "• Yüksek güvenlik, kalite ve çevre standartları",
+        "• Zamanında teslim garantisi",
+        "OSB Energy, sadece enerji üretim sistemlerini değil, o sistemlerin üzerinde yükseleceği sağlam altyapıyı da inşa eder. Bizim için her proje, güvenli bir temel üzerine inşa edilen uzun vadeli bir ortaklıktır."
+      ],
+      "source": "https://osbenergy.com.tr/c"
+    },
+    {
+      "title": "ENH Proje Yönetimi ve İmalatı",
+      "text": [
+        "Enerji üretiminin sürekliliği, doğru planlanmış ve güvenli bir Enerji Nakil Hattı (ENH) altyapısıyla mümkündür.",
+        "OSB Energy, yenilenebilir enerji santralleri ve endüstriyel tesisler için ENH proje yönetimi ve imalatı alanında uçtan uca çözümler sunar. Proje tasarımından saha uygulamasına kadar tüm süreçlerde yüksek güvenlik, kalite ve verimlilik esas alınır.",
+        "Hizmet Kapsamımız",
+        "• Proje Tasarımı ve Planlama: Hat güzergâh etüdü, topoğrafik ölçümler, zemin analizleri ve teknik çizimlerin hazırlanması.",
+        "• Mühendislik ve Ruhsat Süreçleri: TEDAŞ, TEİAŞ ve ilgili kurumlarla koordineli şekilde izin, onay ve kabul süreçlerinin yürütülmesi.",
+        "• Direk ve Temel İmalatları: Çelik, beton veya kompozit direklerin üretimi, temellerinin mühendislik standartlarına uygun olarak hazırlanması.",
+        "• İletim Hatları Montajı: İletken, izolatör, toprak teli ve diğer tüm ekipmanların profesyonel montajı.",
+        "• Trafo ve Şalt Sahası Kurulumu: ENH bağlantılı trafo merkezleri, şalt tesisleri ve enerji dağıtım noktalarının anahtar teslim kurulumu.",
+        "• Test, Devreye Alma ve Kabul İşlemleri: Hat testleri, ölçümler, devreye alma prosedürleri ve resmi kabul süreçlerinin eksiksiz tamamlanması.",
+        "Proje Yönetimi Yaklaşımımız",
+        "• Uluslararası standartlara uygun mühendislik disiplini",
+        "• Şeffaf süreç yönetimi ve saha koordinasyonu",
+        "• İş güvenliği ve çevre koruma öncelikli uygulamalar",
+        "• Zamanında teslim ve kalite kontrol raporlaması",
+        "Neden OSB Energy?",
+        "• ENH projelerinde deneyimli mühendislik kadrosu",
+        "• TEİAŞ ve TEDAŞ onaylı uygulama geçmişi",
+        "• Yüksek güvenlik standartları ve çevreye duyarlı yaklaşım",
+        "• Tüm enerji projeleriyle entegre çalışan sistem çözümleri",
+        "OSB Energy, enerji üretimini tüketiciye ulaştıran en kritik hattı güvenle inşa eder.",
+        "Biz, enerjiyi yalnızca üretmekle kalmaz; onu geleceğe taşırız."
+      ],
+      "source": "https://osbenergy.com.tr/d"
+    },
+    {
+      "title": "KVKK",
+      "text": [
+        "OSB Enerji Sanayi ve Ticaret A.Ş. (“Şirket”) olarak, 6698 sayılı Kişisel Verilerin Korunması Kanunu (“KVKK”) uyarınca, kişisel verilerinizin güvenliğini sağlamak ve şeffaflık ilkesi doğrultusunda sizi bilgilendirmek amacıyla bu aydınlatma metnini hazırladık.",
+        "1. Kişisel Verilerin Toplanma Yöntemi ve Hukuki Sebebi",
+        "Kişisel verileriniz; web sitemiz (https://windsolarosbenergy.com.tr ) üzerinden yapılan iletişim formları, e-posta yazışmaları, telefon görüşmeleri, iş başvuruları veya müşteri ilişkileri süreçleri aracılığıyla otomatik veya otomatik olmayan yollarla toplanabilir.",
+        "Toplanan kişisel veriler, KVKK’nın 5. ve 6. maddelerinde belirtilen aşağıdaki hukuki sebeplere dayanılarak işlenmektedir:",
+        "Sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması,",
+        "Hukuki yükümlülüğün yerine getirilmesi,",
+        "Veri sahibinin açık rızasının bulunması,",
+        "Meşru menfaat kapsamında veri işlenmesinin zorunlu olması.",
+        "2. Kişisel Verilerin İşlenme Amaçları",
+        "Toplanan veriler aşağıdaki amaçlarla işlenmektedir:",
+        "Müşteri ilişkilerinin yürütülmesi, teklif ve proje süreçlerinin yönetilmesi,",
+        "Hizmet ve ürün taleplerinin değerlendirilmesi,",
+        "İletişim taleplerine geri dönüş yapılması,",
+        "Yasal yükümlülüklerin yerine getirilmesi,",
+        "Şirket faaliyetlerinin güvenli şekilde yürütülmesi.",
+        "3. Kişisel Verilerin Aktarılması",
+        "Kişisel verileriniz, yukarıda belirtilen amaçlarla sınırlı olmak üzere:",
+        "Resmî kurum ve kuruluşlara (yasal zorunluluk halinde),",
+        "Hizmet aldığımız tedarikçi ve iş ortaklarımıza (örneğin teknik destek, muhasebe, danışmanlık hizmetleri), aktarılabilir.",
+        "Verileriniz yurt dışına aktarılmamaktadır.",
+        "4. Veri Sahibinin Hakları",
+        "KVKK’nın 11. maddesi uyarınca veri sahibi olarak aşağıdaki haklara sahipsiniz:",
+        "Kişisel verinizin işlenip işlenmediğini öğrenme,",
+        "İşlenmişse buna ilişkin bilgi talep etme,",
+        "İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,",
+        "Verilerin aktarıldığı üçüncü kişileri bilme,",
+        "Eksik veya yanlış işlenmişse düzeltilmesini isteme,",
+        "KVKK’da öngörülen şartlar çerçevesinde silinmesini veya yok edilmesini isteme,",
+        "Düzeltme, silme, yok etme işlemlerinin aktarıldığı üçüncü kişilere bildirilmesini isteme,",
+        "İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi sonucu aleyhinize bir sonucun ortaya çıkmasına itiraz etme,",
+        "Zarara uğramanız hâlinde tazminat talep etme.",
+        "5. Başvuru Yöntemi",
+        "Haklarınıza ilişkin taleplerinizi, kimliğinizi doğrulayan belgelerle birlikte",
+        "\"info@windsolarosbenergy.com.tr\"",
+        "adresine e-posta yoluyla iletebilirsiniz."
+      ],
+      "source": "https://osbenergy.com.tr/kvkk"
+    }
+  ],
+  "blogs": [
+    {
+      "title": "Rüzgar Enerji Santrali Projelerinde Son Durum",
+      "image": "assets/blog-1.webp",
+      "source": "https://osbenergy.com.tr/BlogDetails?id=1",
+      "text": [
+        "2025 yılı itibarıyla 5-1 H yasası kapsamında Rüzgar Enerji Santrali Projelerinde Son durum;",
+        "Rüzgar Enerji Santrallerinin yaşam ömrü ve kapasite faktörünün Güneş Enerji Santrallerine göre 2 katıdan fazla olması sebebi ile Yatırımcılar Rüzgar Enerji Santrali Projelerine daha fazla ilgi göstermiştir.",
+        "Ayrıca 2022 yılından sonra",
+        "5-1 h kapsamında yapılacak RES Projeleri için bölge kısıtı kalkmasıyla beraber RES Projelerine ilgili daha fazla artmıştır. Son 3 yılda bu kapsamda 60 adet RES projesi başvuru yapılmıştır. 35 adet RES projesinide OSB Enerji Türkiye olarak biz geliştirmiş olmaktan dolayı gurur duyuyoruz.",
+        "Bu Projelerin 48 tanesi Dağıtım, 12 tanesi ise İletim Sistemi üzerinden yapılacaktır.",
+        "Çoğunlukla projeler Marmara ve Ege Bölgesinde yapılmaktadır.",
+        "Bu kapsamda Yatırım yapan bazı firmalar ise şunlardır;",
+        "Coca-Cola, Philips Morris, Köfte Yusuf , Ayyıldız Tekstil, Balcıoğlu Grup , Ekomar Hastanesi , Işıksoy Tekstil , Özdilek, Sümer Plastik , Elyaf Tekstil, Harput Holding…"
+      ]
+    },
+    {
+      "title": "Rüzgar Enerji Santral Projelerinde Doğru Yatırım",
+      "image": "assets/blog-2.webp",
+      "source": "https://osbenergy.com.tr/BlogDetails?id=2",
+      "text": [
+        "5-1 H yasası kapsamında kurulacak Rüzgar Enerji Santral Projelerinde doğru yatırım için nelere dikkat edilmelidir;",
+        "Türkiye’de lisanslı Rüzgar Enerji Santrali projelerinin 20 yıllık geçmişi bulunmaktadır. Bu sebeple sektör gelişim sürecini tam olarak tamamlayamasa da ciddi yol kat etmiştir.",
+        "Ancak 5-1 H yasası kapsamında lisanssız RES Projelerinin ise 5 yıllık geçmişi bulunmaktadır ve emekleme döneminde sayılabilir.",
+        "Yasa Koyucu, Yatırımcıların en az zararı görerek ve en doğru yatırımı yapabilmesi için mevzuatları olabildiğince hassas ve doğru şekilde oluşturmaya çalışmaktadır. Bu da yatırım süreçlerinin uzamasına ve Yatırımcıların zaman zaman yatırımdan vazgeçmesine sebep olabilecek düzeyde yorucu olmaktadır.  Yatırımcıların öncelikli iş kolu bu olmadığı için burada Proje Yöentimi ve Danışmalık hizmeti aldıkları firmaları doğru tercih etmeleri çok önemlidir.",
+        "Doğru Yatırım için nelere dikkat edilmeli peki ;",
+        "Proje Yönetim ve Danışmanlık hizmeti aldıkları firmadan süreci tanımlayan ve özetleyen bir iş akış şeması talep edilmelidir.",
+        "İzin süreçleri için talep edilen iş akış şemasını kendileride yakınen takip etmeliler.",
+        "Ben kısa İş Akış Şemasında nelere dikkat edilmesi gerektiğini belirtmeye çalışacağım.",
+        "Çağrı Mektubu sürecinin tamamlanması yaklaşık 6 ay sürmektedir. Bu süreçte Dağıtım şirketi ve TEiAŞ’tan tahsis edilecek kapasite ilk 2 ay içinde belli olmaktadır. Bu süreci Yatırımcı tarafıda Dağıtım şirketinin web sitesinden takip edebilir.",
+        "Çağrı Mektubu süreci olumlu tamamlandığında, Bağlantı Anlaşması için  1 yıllık bir süre verilmektedir. Bu süre içerisinde Statik, Santral ve ENH Projeleri çizilmelidir. ÇED ve İmar sürecine başlanması gerekmektedir. Bu süreçlerde doğru takip edilirse 8-9 ay gibi sürede tamamlanmaktadır.",
+        "Bu süreçler olumlu ve zamanında tamamlandıktan sonra RES Projesinin inşai süreci başlamalıdır. İnşaat imalatının sektörde tecrübe sahibi firmalardan yapılması tercih edilmelidir. Konut inşaatından çok farklı dinamikleri olduğu için sektörel tecrübeye değer verilmeli ve inşaat bu konuda tecrübeli firmaya teslim edilmelidir.",
+        "Sektörde tecrübesi olan firmalardan bazıları ise Tanınmış İnşaat, Bektaş İnşaat , Cer-Nes İnşaat, Umut İnşaattır.",
+        "Rüzgar Türbininin Santral elektrik ve Enerji Nakil Hattı Projesinin izin ve inşai süreçlerinde de doğru firma tercihi önemlidir. Proje doğru çizilmez ise izin süreçleri 1 yılı geçebilmektedir. Burada Orman , Maden Sahaları ve şahış parsellerine dikkat edilmeli ve olabildiğince buralardan geçmeden projeler çizilmelidir.",
+        "İmalat ve Projelerin çizimi aynı firma tarafından yapılması tercih edilmelidir.",
+        "İmalat sürecinde ise doğru tercih yapılmaz ise Rüzgar Türbininin sürekli arızalanması ve Rüzgar Türbininin garanti kapsamı dışına çıkmasına hatta Türbinin yanmasına sebep olabilecek ciddi sorunlarla karşılaşılabilir.",
+        "Sektörde bu konuda tecrübe sahibi bazı firmalar ise Darma Enerji , Ar-Sen Enerji , Cer-Nes Enerji."
+      ]
+    },
+    {
+      "title": "Güneş Enerji Santrallerinin Kurulum ve İşletimi",
+      "image": "assets/blog-3.webp",
+      "source": "https://osbenergy.com.tr/BlogDetails?id=3",
+      "text": [
+        "Güneş Enerji Santrallerinin kurulum ve işletimi sırasında nelere dikkat edilmelidir:",
+        "Güneş Enerji Santrallerinin (GES) kurulum ve işletim süreçleri, teknik, çevresel, finansal ve yasal birçok faktörün dikkate alınmasını gerektirir.",
+        "İşte bu süreçte dikkat edilmesi gereken temel hususlar:",
+        "1-) Kurulum Aşamasında Dikkat Edilmesi Gerekenler",
+        "A. Yer Seçimi ve Analiz",
+        "Güneş Işınımı ve Meteorolojik Veriler:",
+        "Bölgenin yıllık güneşlenme süresi, ışınım şiddeti (kWh/m²) ve hava koşulları (kar, toz, yağmur) analiz edilmeli.",
+        "Arazi ve Topografya:",
+        "Düz, engebesiz ve gölgelenmeyen alanlar tercih edilmeli. Tarım arazileri veya doğal yaşam alanlarına zarar vermekten kaçınılmalı.",
+        "Şebeke Bağlantı Noktası:",
+        "Trafo merkezlerine yakınlık, enerji iletim kayıplarını ve maliyetleri azaltır.",
+        "Çevresel Etki Değerlendirmesi (ÇED):",
+        "Projenin flora, fauna ve su kaynakları üzerindeki etkisi incelenmeli.",
+        "B. Teknik Tasarım ve Teknoloji Seçimi:",
+        "Fotovoltaik (PV) panel türleri (monokristal, polikristal, ince film) verimlilik, maliyet ve dayanıklılık açısından karşılaştırılmalı.",
+        "İnverter ve Sistem Tasarımı:",
+        "İnverter kapasitesi, panel dizilimi ve gölgelenme analizi (string inverter vs. mikro inverter) optimize edilmeli.",
+        "Yapısal Dayanıklılık :",
+        "Panellerin montaj sistemleri rüzgar, kar yükü ve deprem risklerine karşı tasarlanmalı.",
+        "Elektriksel Altyapı:",
+        "Kablolama, topraklama, koruma sistemleri ve trafo seçimi ulusal elektrik standartlarına uygun olmalı.",
+        "C. Yasal ve İdari Süreçler",
+        "Lisans ve İzinler:",
+        "Enerji Piyasası Düzenleme Kurumu (EPDK) lisansı, çevre izinleri, imar planı uygunluğu ve arazi kullanım izinleri alınmalı.",
+        "Şebeke Bağlantı Anlaşması: Dağıtım şirketiyle bağlantı kapasitesi ve teknik şartlar görüşülmeli.",
+        "Vergi ve Teşvikler:",
+        "Yatırım indirimleri, KDV muafiyeti veya yenilenebilir enerji destekleri (YEKDEM) gibi finansal avantajlar araştırılmalı.",
+        "D. Finansal Planlama",
+        "Maliyet Analizi: Kurulum maliyeti (panel, inverter, işçilik), bakım ve işletme giderleri hesaplanmalı.",
+        "Geri Ödeme Süresi:",
+        "Yatırımın geri dönüş süresi, enerji satış fiyatı ve tüketim ihtiyacına göre belirlenmeli.",
+        "Sigorta: Doğal afet, yangın veya teknik arıza risklerine karşı sigorta yaptırılmalı.",
+        "2. İşletim ve Bakım Aşamasında Dikkat Edilmesi Gerekenler",
+        "A. Performans İzleme",
+        "SCADA Sistemleri: Anlık enerji üretimi, inverter verimi ve arıza tespiti için uzaktan izleme sistemleri kullanılmalı.",
+        "Verimlilik Analizi: Beklenen ve gerçekleşen üretim verileri karşılaştırılarak performans düşüklüğü tespit edilmeli.",
+        "B. Düzenli Bakım",
+        "Panel Temizliği: Toz, polen veya kar birikmesi panellerin verimini %20'ye kadar düşürebilir. Periyodik temizlik yapılmalı.",
+        "Elektriksel Kontroller: Bağlantılar, kablolar ve inverterlar ısınma, korozyon veya gevşeme açısından denetlenmeli.",
+        "Yedek Parça Yönetimi: İnverter, sigorta veya bağlantı elemanları için stok bulundurulmalı.",
+        "C. Çevresel ve Sosyal Yönetim",
+        "Atık Yönetimi:",
+        "Ömrünü tamamlamış paneller ve aküler geri dönüşüm tesislerine gönderilmeli (CdTe panellerde kadmiyum riski!).",
+        "Toplumsal Kabul: Yerel halkla iletişim kurularak projenin sosyal etkisi minimize edilmeli.",
+        "D. Güvenlik",
+        "Yangın Önlemler:",
+        "Elektriksel arklar veya aşırı ısınma riskine karşı yangın söndürme sistemleri kurulmalı.",
+        "Fiziksel Güvenlik:",
+        "Hırsızlık veya vandalizmi önlemek için çit, kamera veya güvenlik görevlisi kullanılmalı.",
+        "GES Santrali tercih edilirken ien önemli ve dikkat edilmesi gereken konu ise uzun vadeli planlamadır.",
+        "Uzun Vadeli Planlama",
+        "Teknoloji Güncelleme:",
+        "Yeni nesil paneller veya enerji depolama sistemleriyle verimlilik artırılmalı.",
+        "Ömrünü Tamamlama (Decommissioning) :",
+        "12-15 yıl sonra panellerin sökülmesi ve geri dönüşümü planlanmalı.",
+        "Özetle GES projeleri, disiplinlerarası bir yaklaşım gerektirir. Başarılı bir tesis için *teknik mükemmellik, **yasal uyumluluk, **çevre dostu tasarım* ve *sürdürülebilir finansman* bir arada olmalıdır. Ayrıca, işletme sürecinde *proaktif bakım* ve *veri odaklı karar alma* kritik önem taşır."
+      ]
+    }
+  ],
+  "brand": [
+    "assets/logo-inner.webp",
+    "assets/map.webp",
+    "assets/01.webp",
+    "assets/02.webp",
+    "assets/03.webp",
+    "assets/04.webp",
+    "assets/05.webp",
+    "assets/06.webp",
+    "assets/07.webp",
+    "assets/08.webp",
+    "assets/09.webp",
+    "assets/10.webp",
+    "assets/11.webp"
+  ],
+  "serviceCards": [
+    {
+      "title": "Rüzgar Enerji Sistemleri Çözümleri",
+      "photo": "assets/official-service-2.webp"
+    },
+    {
+      "title": "Güneş Enerji Sistemleri Çözümleri",
+      "photo": "assets/official-service-1.webp"
+    },
+    {
+      "title": "İnşai Proje Yönetimi & İmalatı",
+      "photo": "assets/official-service-3.webp"
+    },
+    {
+      "title": "ENH Proje Yönetimi & İmalatı",
+      "photo": "assets/official-service-4.webp"
+    }
+  ]
+}

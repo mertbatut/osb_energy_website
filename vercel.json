@@ -1,0 +1,246 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/AboutUs",
+      "destination": "/hakkimizda",
+      "permanent": true
+    },
+    {
+      "source": "/Products",
+      "destination": "/projeler",
+      "permanent": true
+    },
+    {
+      "source": "/Blogs",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/Contact",
+      "destination": "/iletisim",
+      "permanent": true
+    },
+    {
+      "source": "/a",
+      "destination": "/faaliyet-alanlari/0",
+      "permanent": true
+    },
+    {
+      "source": "/b",
+      "destination": "/faaliyet-alanlari/1",
+      "permanent": true
+    },
+    {
+      "source": "/c",
+      "destination": "/faaliyet-alanlari/2",
+      "permanent": true
+    },
+    {
+      "source": "/d",
+      "destination": "/faaliyet-alanlari/3",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/ProductDetails",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/BlogDetails",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/hakkimizda",
+      "destination": "/hakkimizda/index.html"
+    },
+    {
+      "source": "/faaliyet-alanlari",
+      "destination": "/faaliyet-alanlari/index.html"
+    },
+    {
+      "source": "/projeler",
+      "destination": "/projeler/index.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog/index.html"
+    },
+    {
+      "source": "/iletisim",
+      "destination": "/iletisim/index.html"
+    },
+    {
+      "source": "/kvkk",
+      "destination": "/kvkk/index.html"
+    },
+    {
+      "source": "/tasarim-sistemi",
+      "destination": "/tasarim-sistemi/index.html"
+    },
+    {
+      "source": "/projeler/3",
+      "destination": "/projeler/3/index.html"
+    },
+    {
+      "source": "/projeler/4",
+      "destination": "/projeler/4/index.html"
+    },
+    {
+      "source": "/projeler/5",
+      "destination": "/projeler/5/index.html"
+    },
+    {
+      "source": "/projeler/6",
+      "destination": "/projeler/6/index.html"
+    },
+    {
+      "source": "/projeler/7",
+      "destination": "/projeler/7/index.html"
+    },
+    {
+      "source": "/projeler/8",
+      "destination": "/projeler/8/index.html"
+    },
+    {
+      "source": "/projeler/9",
+      "destination": "/projeler/9/index.html"
+    },
+    {
+      "source": "/projeler/10",
+      "destination": "/projeler/10/index.html"
+    },
+    {
+      "source": "/projeler/11",
+      "destination": "/projeler/11/index.html"
+    },
+    {
+      "source": "/projeler/12",
+      "destination": "/projeler/12/index.html"
+    },
+    {
+      "source": "/projeler/13",
+      "destination": "/projeler/13/index.html"
+    },
+    {
+      "source": "/projeler/14",
+      "destination": "/projeler/14/index.html"
+    },
+    {
+      "source": "/projeler/15",
+      "destination": "/projeler/15/index.html"
+    },
+    {
+      "source": "/projeler/16",
+      "destination": "/projeler/16/index.html"
+    },
+    {
+      "source": "/projeler/17",
+      "destination": "/projeler/17/index.html"
+    },
+    {
+      "source": "/projeler/18",
+      "destination": "/projeler/18/index.html"
+    },
+    {
+      "source": "/projeler/19",
+      "destination": "/projeler/19/index.html"
+    },
+    {
+      "source": "/projeler/20",
+      "destination": "/projeler/20/index.html"
+    },
+    {
+      "source": "/projeler/21",
+      "destination": "/projeler/21/index.html"
+    },
+    {
+      "source": "/projeler/22",
+      "destination": "/projeler/22/index.html"
+    },
+    {
+      "source": "/projeler/23",
+      "destination": "/projeler/23/index.html"
+    },
+    {
+      "source": "/projeler/24",
+      "destination": "/projeler/24/index.html"
+    },
+    {
+      "source": "/projeler/25",
+      "destination": "/projeler/25/index.html"
+    },
+    {
+      "source": "/projeler/26",
+      "destination": "/projeler/26/index.html"
+    },
+    {
+      "source": "/projeler/27",
+      "destination": "/projeler/27/index.html"
+    },
+    {
+      "source": "/projeler/28",
+      "destination": "/projeler/28/index.html"
+    },
+    {
+      "source": "/projeler/1",
+      "destination": "/projeler/1/index.html"
+    },
+    {
+      "source": "/faaliyet-alanlari/0",
+      "destination": "/faaliyet-alanlari/0/index.html"
+    },
+    {
+      "source": "/faaliyet-alanlari/1",
+      "destination": "/faaliyet-alanlari/1/index.html"
+    },
+    {
+      "source": "/faaliyet-alanlari/2",
+      "destination": "/faaliyet-alanlari/2/index.html"
+    },
+    {
+      "source": "/faaliyet-alanlari/3",
+      "destination": "/faaliyet-alanlari/3/index.html"
+    },
+    {
+      "source": "/blog/0",
+      "destination": "/blog/0/index.html"
+    },
+    {
+      "source": "/blog/1",
+      "destination": "/blog/1/index.html"
+    },
+    {
+      "source": "/blog/2",
+      "destination": "/blog/2/index.html"
+    }
+  ]
+}

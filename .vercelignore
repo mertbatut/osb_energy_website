@@ -1,0 +1,7 @@
+OSB-ENERGY-landing-handoff/
+blender/
+docs/
+tests/
+test-results/
+playwright-report/
+.claude/

@@ -34,3 +34,8 @@ blender/assets/*.fbx
 *.blend
 *.blend1
 *.blend2
+
+# Browser verification artifacts
+test-results/
+playwright-report/
+.env*

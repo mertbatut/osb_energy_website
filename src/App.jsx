@@ -1,71 +1,60 @@
-import { useEffect, useRef, useState } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import Lenis from "lenis";
-import useReducedMotion from "./hooks/useReducedMotion.js";
-import useMotion from "./hooks/useMotion.js";
-
-import Navbar from "./components/layout/Navbar.jsx";
-import Footer from "./components/layout/Footer.jsx";
-import Hero from "./components/sections/Hero.jsx";
-import TrustStrip from "./components/sections/TrustStrip.jsx";
-import Solutions from "./components/sections/Solutions.jsx";
-import StageScene from "./components/sections/StageScene.jsx";
-import FinancialImpact from "./components/sections/FinancialImpact.jsx";
-import Journey from "./components/sections/Journey.jsx";
-import ProcessTimeline from "./components/sections/ProcessTimeline.jsx";
-import SectorMarquee from "./components/sections/SectorMarquee.jsx";
-import Contact from "./components/sections/Contact.jsx";
-
-gsap.registerPlugin(ScrollTrigger);
-
-export default function App() {
-  const prefersReducedMotion = useReducedMotion();
+import { useEffect, useRef, useMemo } from "react";
+import Home from "./site/Home";
+import Pages from "./site/Pages";
+import { Header, Footer, useEntrance } from "./site/Shared";
+import { resolveRoute, metadata } from "./site/routes";
+export default function App({ url }) {
+  const input = url || (typeof window === "undefined" ? "/" : window.location.href);
+  const route = useMemo(() => resolveRoute(input), [input]);
   const rootRef = useRef(null);
-  const lenisRef = useRef(null);
-  const [scrollPhase, setScrollPhase] = useState(null);
-  const [isPinned, setIsPinned] = useState(false);
-
-  // Lenis smooth scroll
+  useEntrance(rootRef);
   useEffect(() => {
-    if (prefersReducedMotion) return;
-
-    const lenis = new Lenis({ lerp: 0.085, wheelMultiplier: 0.95 });
-    lenis.on("scroll", ScrollTrigger.update);
-    lenisRef.current = lenis;
-
-    const tickerCallback = (time) => {
-      lenis.raf(time * 1000);
-    };
-    gsap.ticker.add(tickerCallback);
-    gsap.ticker.lagSmoothing(0);
-
-    return () => {
-      gsap.ticker.remove(tickerCallback);
-      lenisRef.current = null;
-      lenis.destroy();
-    };
-  }, [prefersReducedMotion]);
-
-  // All GSAP animations — state setters are stable, so this object is safe to recreate
-  useMotion(rootRef, prefersReducedMotion, lenisRef, {
-    onStagePhase: setScrollPhase,
-    onStagePinToggle: setIsPinned,
-  });
-
+    document.documentElement.dataset.appReady = "true";
+    document.body.classList.toggle("editorial-home", route.page === "ana");
+    const meta = metadata(route);
+    document.title = meta.title;
+    for (const [name, value] of Object.entries({
+      description: meta.description,
+      robots: meta.noindex ? "noindex, follow" : "index, follow",
+      "og:title": meta.title,
+      "og:description": meta.description,
+      "og:url": meta.canonical,
+      "og:image": meta.image,
+      "og:type": route.page === "yazi" ? "article" : "website",
+      "twitter:card": "summary_large_image",
+      "twitter:title": meta.title,
+      "twitter:description": meta.description,
+      "twitter:image": meta.image,
+    })) {
+      const attribute = name.startsWith("og:") ? "property" : "name";
+      let node = document.querySelector(`meta[${attribute}="${name}"]`);
+      if (!node) {
+        node = document.createElement("meta");
+        node.setAttribute(attribute, name);
+        document.head.append(node);
+      }
+      node.content = value;
+    }
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.rel = "canonical";
+      document.head.append(canonical);
+    }
+    canonical.href = meta.canonical;
+    if (window.location.hash)
+      requestAnimationFrame(() =>
+        document.getElementById(window.location.hash.slice(1))?.scrollIntoView(),
+      );
+  }, [route]);
   return (
-    <div ref={rootRef} style={{ overflowX: "clip" }}>
-      <Navbar />
-      <Hero />
-      <TrustStrip />
-      <main>
-        <Solutions />
-        <StageScene scrollPhase={scrollPhase} isPinned={isPinned} />
-        <FinancialImpact />
-        <Journey />
-        <ProcessTimeline />
-        <SectorMarquee />
-        <Contact />
+    <div ref={rootRef} className={route.page === "ana" ? "editorial-home" : "interior-page"}>
+      <a className="skip" href="#main">
+        İçeriğe geç
+      </a>
+      <Header page={route.page} />
+      <main id="main" tabIndex="-1">
+        {route.page === "ana" ? <Home /> : <Pages route={route} />}
       </main>
       <Footer />
     </div>

@@ -1,0 +1,23 @@
+{
+  "environment": "Production build, Vite preview with static route mapping",
+  "stats": {
+    "startTime": "2026-12-10T22:02:31.752Z",
+    "duration": 25539.277000000002,
+    "expected": 190,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "widths": [
+    360,
+    390,
+    1280,
+    1440
+  ],
+  "pages": 42,
+  "projects": 27,
+  "RES": 24,
+  "GES": 3,
+  "services": 4,
+  "articles": 3
+}

@@ -1,0 +1,906 @@
+[
+  {
+    "label": "reference",
+    "width": 360,
+    "errors": [],
+    "measurements": {
+      "width": 360,
+      "scroll": 360,
+      "hero": "21.12px",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 73.59375,
+        "top": 0,
+        "right": 360,
+        "bottom": 73.59375,
+        "left": 0
+      },
+      "sections": [
+        {
+          "class": "landing-hero landing-hero-photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 844,
+            "top": 0,
+            "right": 360,
+            "bottom": 844,
+            "left": 0
+          }
+        },
+        {
+          "class": "experience-section",
+          "rect": {
+            "x": 0,
+            "y": 844,
+            "width": 360,
+            "height": 522.203125,
+            "top": 844,
+            "right": 360,
+            "bottom": 1366.203125,
+            "left": 0
+          }
+        },
+        {
+          "class": "activity-section",
+          "rect": {
+            "x": 0,
+            "y": 1366.203125,
+            "width": 360,
+            "height": 688.59375,
+            "top": 1366.203125,
+            "right": 360,
+            "bottom": 2054.796875,
+            "left": 0
+          }
+        },
+        {
+          "class": "portfolio-section",
+          "rect": {
+            "x": 0,
+            "y": 2054.796875,
+            "width": 360,
+            "height": 947.5625,
+            "top": 2054.796875,
+            "right": 360,
+            "bottom": 3002.359375,
+            "left": 0
+          }
+        },
+        {
+          "class": "stats",
+          "rect": {
+            "x": 0,
+            "y": 3002.359375,
+            "width": 360,
+            "height": 571.625,
+            "top": 3002.359375,
+            "right": 360,
+            "bottom": 3573.984375,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section references",
+          "rect": {
+            "x": 0,
+            "y": 3573.984375,
+            "width": 360,
+            "height": 244,
+            "top": 3573.984375,
+            "right": 360,
+            "bottom": 3817.984375,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section",
+          "rect": {
+            "x": 0,
+            "y": 3817.984375,
+            "width": 360,
+            "height": 1202.375,
+            "top": 3817.984375,
+            "right": 360,
+            "bottom": 5020.359375,
+            "left": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "label": "app",
+    "width": 360,
+    "errors": [],
+    "measurements": {
+      "width": 360,
+      "scroll": 360,
+      "hero": "21.12px",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 73.59375,
+        "top": 0,
+        "right": 360,
+        "bottom": 73.59375,
+        "left": 0
+      },
+      "sections": [
+        {
+          "class": "landing-hero landing-hero-photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 844,
+            "top": 0,
+            "right": 360,
+            "bottom": 844,
+            "left": 0
+          }
+        },
+        {
+          "class": "experience-section",
+          "rect": {
+            "x": 0,
+            "y": 844,
+            "width": 360,
+            "height": 522.203125,
+            "top": 844,
+            "right": 360,
+            "bottom": 1366.203125,
+            "left": 0
+          }
+        },
+        {
+          "class": "activity-section",
+          "rect": {
+            "x": 0,
+            "y": 1366.203125,
+            "width": 360,
+            "height": 688.59375,
+            "top": 1366.203125,
+            "right": 360,
+            "bottom": 2054.796875,
+            "left": 0
+          }
+        },
+        {
+          "class": "portfolio-section",
+          "rect": {
+            "x": 0,
+            "y": 2054.796875,
+            "width": 360,
+            "height": 947.5625,
+            "top": 2054.796875,
+            "right": 360,
+            "bottom": 3002.359375,
+            "left": 0
+          }
+        },
+        {
+          "class": "stats",
+          "rect": {
+            "x": 0,
+            "y": 3002.359375,
+            "width": 360,
+            "height": 571.625,
+            "top": 3002.359375,
+            "right": 360,
+            "bottom": 3573.984375,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section references",
+          "rect": {
+            "x": 0,
+            "y": 3573.984375,
+            "width": 360,
+            "height": 244,
+            "top": 3573.984375,
+            "right": 360,
+            "bottom": 3817.984375,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section",
+          "rect": {
+            "x": 0,
+            "y": 3817.984375,
+            "width": 360,
+            "height": 1202.375,
+            "top": 3817.984375,
+            "right": 360,
+            "bottom": 5020.359375,
+            "left": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "label": "reference",
+    "width": 390,
+    "errors": [],
+    "measurements": {
+      "width": 390,
+      "scroll": 390,
+      "hero": "21.84px",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 73.59375,
+        "top": 0,
+        "right": 390,
+        "bottom": 73.59375,
+        "left": 0
+      },
+      "sections": [
+        {
+          "class": "landing-hero landing-hero-photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "top": 0,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          }
+        },
+        {
+          "class": "experience-section",
+          "rect": {
+            "x": 0,
+            "y": 844,
+            "width": 390,
+            "height": 540.953125,
+            "top": 844,
+            "right": 390,
+            "bottom": 1384.953125,
+            "left": 0
+          }
+        },
+        {
+          "class": "activity-section",
+          "rect": {
+            "x": 0,
+            "y": 1384.953125,
+            "width": 390,
+            "height": 688.59375,
+            "top": 1384.953125,
+            "right": 390,
+            "bottom": 2073.546875,
+            "left": 0
+          }
+        },
+        {
+          "class": "portfolio-section",
+          "rect": {
+            "x": 0,
+            "y": 2073.546875,
+            "width": 390,
+            "height": 983.578125,
+            "top": 2073.546875,
+            "right": 390,
+            "bottom": 3057.125,
+            "left": 0
+          }
+        },
+        {
+          "class": "stats",
+          "rect": {
+            "x": 0,
+            "y": 3057.125,
+            "width": 390,
+            "height": 588.84375,
+            "top": 3057.125,
+            "right": 390,
+            "bottom": 3645.96875,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section references",
+          "rect": {
+            "x": 0,
+            "y": 3645.96875,
+            "width": 390,
+            "height": 244,
+            "top": 3645.96875,
+            "right": 390,
+            "bottom": 3889.96875,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section",
+          "rect": {
+            "x": 0,
+            "y": 3889.96875,
+            "width": 390,
+            "height": 1225.28125,
+            "top": 3889.96875,
+            "right": 390,
+            "bottom": 5115.25,
+            "left": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "label": "app",
+    "width": 390,
+    "errors": [],
+    "measurements": {
+      "width": 390,
+      "scroll": 390,
+      "hero": "21.84px",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 73.59375,
+        "top": 0,
+        "right": 390,
+        "bottom": 73.59375,
+        "left": 0
+      },
+      "sections": [
+        {
+          "class": "landing-hero landing-hero-photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "top": 0,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          }
+        },
+        {
+          "class": "experience-section",
+          "rect": {
+            "x": 0,
+            "y": 844,
+            "width": 390,
+            "height": 540.953125,
+            "top": 844,
+            "right": 390,
+            "bottom": 1384.953125,
+            "left": 0
+          }
+        },
+        {
+          "class": "activity-section",
+          "rect": {
+            "x": 0,
+            "y": 1384.953125,
+            "width": 390,
+            "height": 688.59375,
+            "top": 1384.953125,
+            "right": 390,
+            "bottom": 2073.546875,
+            "left": 0
+          }
+        },
+        {
+          "class": "portfolio-section",
+          "rect": {
+            "x": 0,
+            "y": 2073.546875,
+            "width": 390,
+            "height": 983.578125,
+            "top": 2073.546875,
+            "right": 390,
+            "bottom": 3057.125,
+            "left": 0
+          }
+        },
+        {
+          "class": "stats",
+          "rect": {
+            "x": 0,
+            "y": 3057.125,
+            "width": 390,
+            "height": 588.84375,
+            "top": 3057.125,
+            "right": 390,
+            "bottom": 3645.96875,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section references",
+          "rect": {
+            "x": 0,
+            "y": 3645.96875,
+            "width": 390,
+            "height": 244,
+            "top": 3645.96875,
+            "right": 390,
+            "bottom": 3889.96875,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section",
+          "rect": {
+            "x": 0,
+            "y": 3889.96875,
+            "width": 390,
+            "height": 1225.28125,
+            "top": 3889.96875,
+            "right": 390,
+            "bottom": 5115.25,
+            "left": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "label": "reference",
+    "width": 1280,
+    "errors": [],
+    "measurements": {
+      "width": 1280,
+      "scroll": 1280,
+      "hero": "35.2px",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 84,
+        "top": 0,
+        "right": 1280,
+        "bottom": 84,
+        "left": 0
+      },
+      "sections": [
+        {
+          "class": "landing-hero landing-hero-photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 900,
+            "top": 0,
+            "right": 1280,
+            "bottom": 900,
+            "left": 0
+          }
+        },
+        {
+          "class": "experience-section",
+          "rect": {
+            "x": 0,
+            "y": 900,
+            "width": 1280,
+            "height": 564.1875,
+            "top": 900,
+            "right": 1280,
+            "bottom": 1464.1875,
+            "left": 0
+          }
+        },
+        {
+          "class": "activity-section",
+          "rect": {
+            "x": 0,
+            "y": 1464.1875,
+            "width": 1280,
+            "height": 593.25,
+            "top": 1464.1875,
+            "right": 1280,
+            "bottom": 2057.4375,
+            "left": 0
+          }
+        },
+        {
+          "class": "portfolio-section",
+          "rect": {
+            "x": 0,
+            "y": 2057.4375,
+            "width": 1280,
+            "height": 1066.578125,
+            "top": 2057.4375,
+            "right": 1280,
+            "bottom": 3124.015625,
+            "left": 0
+          }
+        },
+        {
+          "class": "stats",
+          "rect": {
+            "x": 0,
+            "y": 3124.015625,
+            "width": 1280,
+            "height": 510.265625,
+            "top": 3124.015625,
+            "right": 1280,
+            "bottom": 3634.28125,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section references",
+          "rect": {
+            "x": 0,
+            "y": 3634.28125,
+            "width": 1280,
+            "height": 332.453125,
+            "top": 3634.28125,
+            "right": 1280,
+            "bottom": 3966.734375,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section",
+          "rect": {
+            "x": 0,
+            "y": 3966.734375,
+            "width": 1280,
+            "height": 617.59375,
+            "top": 3966.734375,
+            "right": 1280,
+            "bottom": 4584.328125,
+            "left": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "label": "app",
+    "width": 1280,
+    "errors": [],
+    "measurements": {
+      "width": 1280,
+      "scroll": 1280,
+      "hero": "35.2px",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 84,
+        "top": 0,
+        "right": 1280,
+        "bottom": 84,
+        "left": 0
+      },
+      "sections": [
+        {
+          "class": "landing-hero landing-hero-photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 900,
+            "top": 0,
+            "right": 1280,
+            "bottom": 900,
+            "left": 0
+          }
+        },
+        {
+          "class": "experience-section",
+          "rect": {
+            "x": 0,
+            "y": 900,
+            "width": 1280,
+            "height": 564.1875,
+            "top": 900,
+            "right": 1280,
+            "bottom": 1464.1875,
+            "left": 0
+          }
+        },
+        {
+          "class": "activity-section",
+          "rect": {
+            "x": 0,
+            "y": 1464.1875,
+            "width": 1280,
+            "height": 593.25,
+            "top": 1464.1875,
+            "right": 1280,
+            "bottom": 2057.4375,
+            "left": 0
+          }
+        },
+        {
+          "class": "portfolio-section",
+          "rect": {
+            "x": 0,
+            "y": 2057.4375,
+            "width": 1280,
+            "height": 1066.578125,
+            "top": 2057.4375,
+            "right": 1280,
+            "bottom": 3124.015625,
+            "left": 0
+          }
+        },
+        {
+          "class": "stats",
+          "rect": {
+            "x": 0,
+            "y": 3124.015625,
+            "width": 1280,
+            "height": 510.265625,
+            "top": 3124.015625,
+            "right": 1280,
+            "bottom": 3634.28125,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section references",
+          "rect": {
+            "x": 0,
+            "y": 3634.28125,
+            "width": 1280,
+            "height": 332.453125,
+            "top": 3634.28125,
+            "right": 1280,
+            "bottom": 3966.734375,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section",
+          "rect": {
+            "x": 0,
+            "y": 3966.734375,
+            "width": 1280,
+            "height": 617.59375,
+            "top": 3966.734375,
+            "right": 1280,
+            "bottom": 4584.328125,
+            "left": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "label": "reference",
+    "width": 1440,
+    "errors": [],
+    "measurements": {
+      "width": 1440,
+      "scroll": 1440,
+      "hero": "39.6px",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 84,
+        "top": 0,
+        "right": 1440,
+        "bottom": 84,
+        "left": 0
+      },
+      "sections": [
+        {
+          "class": "landing-hero landing-hero-photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 900,
+            "top": 0,
+            "right": 1440,
+            "bottom": 900,
+            "left": 0
+          }
+        },
+        {
+          "class": "experience-section",
+          "rect": {
+            "x": 0,
+            "y": 900,
+            "width": 1440,
+            "height": 614,
+            "top": 900,
+            "right": 1440,
+            "bottom": 1514,
+            "left": 0
+          }
+        },
+        {
+          "class": "activity-section",
+          "rect": {
+            "x": 0,
+            "y": 1514,
+            "width": 1440,
+            "height": 631.796875,
+            "top": 1514,
+            "right": 1440,
+            "bottom": 2145.796875,
+            "left": 0
+          }
+        },
+        {
+          "class": "portfolio-section",
+          "rect": {
+            "x": 0,
+            "y": 2145.796875,
+            "width": 1440,
+            "height": 1142.109375,
+            "top": 2145.796875,
+            "right": 1440,
+            "bottom": 3287.90625,
+            "left": 0
+          }
+        },
+        {
+          "class": "stats",
+          "rect": {
+            "x": 0,
+            "y": 3287.90625,
+            "width": 1440,
+            "height": 557.0625,
+            "top": 3287.90625,
+            "right": 1440,
+            "bottom": 3844.96875,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section references",
+          "rect": {
+            "x": 16,
+            "y": 3844.96875,
+            "width": 1408,
+            "height": 348.796875,
+            "top": 3844.96875,
+            "right": 1424,
+            "bottom": 4193.765625,
+            "left": 16
+          }
+        },
+        {
+          "class": "wrap section",
+          "rect": {
+            "x": 16,
+            "y": 4193.765625,
+            "width": 1408,
+            "height": 662,
+            "top": 4193.765625,
+            "right": 1424,
+            "bottom": 4855.765625,
+            "left": 16
+          }
+        }
+      ]
+    }
+  },
+  {
+    "label": "app",
+    "width": 1440,
+    "errors": [],
+    "measurements": {
+      "width": 1440,
+      "scroll": 1440,
+      "hero": "39.6px",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 84,
+        "top": 0,
+        "right": 1440,
+        "bottom": 84,
+        "left": 0
+      },
+      "sections": [
+        {
+          "class": "landing-hero landing-hero-photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1440,
+            "height": 900,
+            "top": 0,
+            "right": 1440,
+            "bottom": 900,
+            "left": 0
+          }
+        },
+        {
+          "class": "experience-section",
+          "rect": {
+            "x": 0,
+            "y": 900,
+            "width": 1440,
+            "height": 614,
+            "top": 900,
+            "right": 1440,
+            "bottom": 1514,
+            "left": 0
+          }
+        },
+        {
+          "class": "activity-section",
+          "rect": {
+            "x": 0,
+            "y": 1514,
+            "width": 1440,
+            "height": 631.796875,
+            "top": 1514,
+            "right": 1440,
+            "bottom": 2145.796875,
+            "left": 0
+          }
+        },
+        {
+          "class": "portfolio-section",
+          "rect": {
+            "x": 0,
+            "y": 2145.796875,
+            "width": 1440,
+            "height": 1142.109375,
+            "top": 2145.796875,
+            "right": 1440,
+            "bottom": 3287.90625,
+            "left": 0
+          }
+        },
+        {
+          "class": "stats",
+          "rect": {
+            "x": 0,
+            "y": 3287.90625,
+            "width": 1440,
+            "height": 557.0625,
+            "top": 3287.90625,
+            "right": 1440,
+            "bottom": 3844.96875,
+            "left": 0
+          }
+        },
+        {
+          "class": "wrap section references",
+          "rect": {
+            "x": 16,
+            "y": 3844.96875,
+            "width": 1408,
+            "height": 348.796875,
+            "top": 3844.96875,
+            "right": 1424,
+            "bottom": 4193.765625,
+            "left": 16
+          }
+        },
+        {
+          "class": "wrap section",
+          "rect": {
+            "x": 16,
+            "y": 4193.765625,
+            "width": 1408,
+            "height": 662,
+            "top": 4193.765625,
+            "right": 1424,
+            "bottom": 4855.765625,
+            "left": 16
+          }
+        }
+      ]
+    }
+  }
+]
