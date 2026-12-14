@@ -1,0 +1,45 @@
+[
+  {
+    "id": "konteyner",
+    "category": "Şebeke ölçekli",
+    "name": "Konteyner tipi enerji depolama",
+    "capacity": "3,73 / 5 MWh",
+    "image": "assets/bess-konteyner.webp",
+    "description": "Yenilenebilir enerji santralleri ve bağımsız depolama projeleri için 20 ft konteyner tipi sistem. Batarya modülleri ve sıvı soğutma tek bir ünitede yer alır.",
+    "specs": [
+      ["Nominal enerji", "3,73 MWh (1C) veya 5 MWh (0,5C)"],
+      ["DC çalışma gerilimi", "1040–1500 Vdc"],
+      ["Hücre", "LFP · 280 / 314 Ah"],
+      ["Soğutma ve koruma", "Sıvı soğutma · IP55"]
+    ]
+  },
+  {
+    "id": "endustriyel-kabin",
+    "category": "Ticari ve endüstriyel",
+    "name": "Modüler enerji depolama kabini",
+    "capacity": "372,7–418 kWh",
+    "image": "assets/bess-endustriyel-kabin.webp",
+    "description": "Fabrika, depo ve ticari tesisler için kabin tipi depolama. Kapasite ihtiyacı arttığında birden fazla kabin paralel bağlanabilir.",
+    "specs": [
+      ["Kabin başına nominal enerji", "372,7 veya 418 kWh"],
+      ["Şarj / deşarj oranı", "372,7 kWh: 0,5C veya 1C · 418 kWh: 0,5C"],
+      ["Hücre", "LFP · 280 / 314 Ah"],
+      ["Soğutma ve koruma", "Sıvı soğutma · IP55"]
+    ]
+  },
+  {
+    "id": "ac-kabin",
+    "category": "AC dış ortam",
+    "name": "AC bağlantılı dış ortam kabini",
+    "capacity": "260 kWh",
+    "image": "assets/bess-ac-kabin.webp",
+    "description": "Batarya, sıvı soğutma ve AC çıkışı aynı kabinde birleştirir. Alçak gerilim bağlantısı gereken tesis içi depolama uygulamaları için tasarlanmıştır.",
+    "specs": [
+      ["Nominal enerji", "260 kWh @ 0,5C"],
+      ["Nominal güç", "125 kW"],
+      ["Çıkış gerilimi", "380 Vac"],
+      ["Hücre", "LFP · 314 Ah"],
+      ["Soğutma ve koruma", "Sıvı soğutma · IP55"]
+    ]
+  }
+]

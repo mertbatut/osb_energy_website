@@ -1,4 +1,5 @@
 import { useRef, useState } from "react";
+import Bess from "./Bess";
 import data from "../data/content.json";
 import { href, normalize, origin } from "./routes";
 import {
@@ -274,6 +275,8 @@ function Contact() {
 export default function Pages({ route }) {
   const { page, id } = route;
   switch (page) {
+    case "bess":
+      return <Bess id={id} variant={route.variant} />;
     case "projeler":
       return <Catalog type={route.type} />;
     case "proje":

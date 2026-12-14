@@ -78,7 +78,7 @@ export function Modal({ dialogRef, label, children, onClose, onKeyDown, ...props
     </dialog>
   );
 }
-export function Header({ page }) {
+export function Header({ page, bessHref }) {
   const dialogRef = useRef(null),
     [open, setOpen] = useState(false);
   const active =
@@ -103,7 +103,7 @@ export function Header({ page }) {
   const links = navItems.map(([key, label]) => (
     <a
       key={key}
-      href={href(key)}
+      href={key === "bess" && bessHref ? bessHref : href(key)}
       aria-current={active === key ? "page" : undefined}
       onClick={close}
     >

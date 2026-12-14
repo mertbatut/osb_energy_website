@@ -1,0 +1,601 @@
+.bess-page #main {
+  background: #fafaf8;
+  color: #252729;
+  font: 400 1rem/1.5 var(--body);
+  letter-spacing: 0;
+}
+.bess-design {
+  --bess-line: #d6d5cf;
+  --bess-muted: #626461;
+  --bess-surface: #eeede8;
+}
+.bess-page #main :is(h1, h2, h3) {
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+}
+.bess-page #main .bess-intro h1 {
+  font-size: clamp(1.953125rem, 3.1vw, 2.44140625rem);
+  font-weight: 550;
+  margin: 16px 0 24px;
+  max-width: 21ch;
+}
+.bess-page #main h2 {
+  font-size: 1.5625rem;
+  font-weight: 550;
+  margin: 0;
+}
+.bess-page #main h3 {
+  font-size: 1.25rem;
+  font-weight: 550;
+}
+.bess-preview-bar {
+  background: #fff;
+  border-bottom: 1px solid var(--bess-line);
+  font-size: 13px;
+}
+.bess-preview-bar > .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 56px;
+}
+.bess-preview-bar > .wrap > span {
+  font-weight: 650;
+  white-space: nowrap;
+}
+.bess-preview-caption {
+  font-weight: 400;
+  color: #72746f;
+}
+.bess-preview-bar nav {
+  display: flex;
+  align-self: stretch;
+  gap: 24px;
+}
+.bess-preview-bar nav a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  color: #626461;
+}
+.bess-preview-bar nav a[aria-current] {
+  color: #252729;
+  border-bottom-color: #252729;
+  text-decoration: none !important;
+}
+.bess-intro {
+  background: var(--bess-surface);
+  border-bottom: 1px solid var(--bess-line);
+}
+.bess-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: 32px;
+  padding-block: 64px;
+  min-height: 520px;
+}
+.bess-copy {
+  position: relative;
+  z-index: 1;
+}
+.bess-intro-label {
+  font: 600 13px/1.5 var(--body);
+  color: var(--bess-muted);
+  margin-bottom: 8px;
+  letter-spacing: 0;
+}
+.bess-intro-label span {
+  font-weight: 400;
+  margin-left: 8px;
+}
+.bess-description {
+  max-width: 44ch;
+  color: var(--bess-muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.bess-page #main .button {
+  background: #292b2d;
+  color: white;
+  clip-path: none;
+  min-height: 48px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 2px;
+}
+.bess-page #main .button:hover {
+  background: #414448;
+}
+.bess-intro .button {
+  margin-top: 32px;
+}
+.bess-product-stage {
+  min-width: 0;
+  position: relative;
+}
+.bess-visual {
+  display: block;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  min-width: 0;
+}
+.bess-product-image {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1100/734;
+  overflow: hidden;
+}
+.bess-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform-origin: 0 0;
+  display: block;
+}
+.bess-stage-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--bess-line);
+  margin-top: -16px;
+  padding-top: 16px;
+  font-size: 13px;
+  color: var(--bess-muted);
+}
+.bess-stage-caption strong {
+  font-size: 20px;
+  font-weight: 500;
+  color: inherit;
+  letter-spacing: -0.025em;
+}
+.bess-units {
+  padding-block: 64px;
+  scroll-margin-top: 24px;
+}
+.bess-section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.bess-section-heading > .bess-intro-label {
+  margin: 0;
+  order: 2;
+}
+.bess-unit-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.bess-unit-list > li {
+  min-width: 0;
+}
+.bess-unit {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid var(--bess-line);
+  padding-bottom: 24px;
+}
+.bess-thumbnail {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  background: #f0efeb;
+  margin-bottom: 24px;
+  overflow: hidden;
+}
+.bess-thumbnail .bess-product-image {
+  width: 100%;
+}
+.bess-unit-name p {
+  font-size: 13px;
+  color: var(--bess-muted);
+  margin-bottom: 8px;
+}
+.bess-unit-name h3 {
+  max-width: 24ch;
+}
+.bess-unit-capacity {
+  font-size: 16px;
+  margin-top: 16px;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+.bess-unit-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: auto;
+  padding-top: 16px;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.bess-unit:is(:hover, :focus-visible) {
+  color: inherit;
+}
+.bess-unit:is(:hover, :focus-visible) h3 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.bess-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 64px;
+  border-top: 1px solid var(--bess-line);
+  padding-top: 32px;
+}
+.bess-contact p {
+  color: var(--bess-muted);
+  margin-top: 8px;
+}
+.bess-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--bess-muted);
+  font-size: 14px;
+  text-underline-offset: 4px;
+}
+.bess-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+  margin-bottom: 24px;
+  font-size: 13px;
+  color: var(--bess-muted);
+}
+.bess-detail-meta strong {
+  font-size: 20px;
+  font-weight: 500;
+  color: inherit;
+}
+.bess-zoom {
+  cursor: zoom-in;
+}
+.bess-zoom-caption {
+  font-size: 13px;
+  color: var(--bess-muted);
+  text-align: center;
+  margin-top: -16px;
+}
+.is-detail .bess-units-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 64px;
+}
+.is-detail .bess-section-heading {
+  display: block;
+}
+.is-detail .bess-section-heading > .bess-intro-label {
+  margin-bottom: 8px;
+}
+.bess-specifications {
+  border-top: 1px solid var(--bess-line);
+  margin: 0;
+}
+.bess-specifications > div {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 24px;
+  padding-block: 20px;
+  border-bottom: 1px solid var(--bess-line);
+}
+.bess-specifications dt {
+  color: var(--bess-muted);
+}
+.bess-specifications dd {
+  margin: 0;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.bess-photo {
+  width: min(95vw, 70rem);
+  background: #f2f1ed;
+  color: #252729;
+}
+.bess-photo img {
+  max-height: 75svh;
+  width: 100%;
+  object-fit: contain;
+}
+.bess-unit-facts {
+  margin: 24px 0 8px;
+  border-top: 1px solid var(--bess-line);
+  font-size: 14px;
+}
+.bess-unit-facts > div {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 12px;
+  border-bottom: 1px solid var(--bess-line);
+  padding: 16px 0;
+}
+.bess-unit-facts dt {
+  color: var(--bess-muted);
+}
+.bess-unit-facts dd {
+  margin: 0;
+  font-weight: 500;
+}
+/* Direction two: a centred, dark product presentation with an editorial row catalogue. */
+.bess-design--antrasit {
+  --bess-surface: #202326;
+}
+.bess-design--antrasit .bess-intro {
+  color: #f8f8f4;
+  --bess-line: #ffffff30;
+  --bess-muted: #b7b9ba;
+  background: radial-gradient(ellipse at 55% 80%, #414548 0%, #262a2d 38%, #202326 80%);
+}
+.bess-design--antrasit.is-index .bess-intro-grid {
+  grid-template-columns: 1fr;
+  gap: 0;
+  padding-block: 48px 32px;
+  min-height: 0;
+}
+.bess-design--antrasit.is-index .bess-copy {
+  text-align: center;
+  justify-self: center;
+  max-width: 650px;
+}
+.bess-page #main .bess-design--antrasit.is-index h1 {
+  max-width: none;
+  margin: 12px 0 16px;
+}
+.bess-design--antrasit.is-index .bess-title-break {
+  display: none;
+}
+.bess-design--antrasit.is-index .bess-description {
+  max-width: 55ch;
+  margin-inline: auto;
+}
+.bess-design--antrasit.is-index .bess-intro .button {
+  margin-top: 24px;
+}
+.bess-page #main .bess-design--antrasit .bess-intro .button {
+  color: #252729;
+  background: #f4f3ed;
+}
+.bess-design--antrasit.is-index .bess-product-stage {
+  width: min(100%, 720px);
+  justify-self: center;
+  margin-top: -32px;
+}
+.bess-design--antrasit .bess-stage-caption {
+  margin-top: -32px;
+}
+.bess-design--antrasit .bess-unit-list {
+  grid-template-columns: 1fr;
+  gap: 0;
+  border-top: 1px solid var(--bess-line);
+}
+.bess-design--antrasit .bess-unit {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr) 160px 120px;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 0;
+}
+.bess-design--antrasit .bess-thumbnail {
+  margin: 0;
+  background: transparent;
+}
+.bess-design--antrasit .bess-unit-capacity,
+.bess-design--antrasit .bess-unit-link {
+  margin: 0;
+  padding: 0;
+}
+.bess-design--antrasit .bess-unit-link {
+  justify-self: end;
+}
+/* Direction three: a white technical catalogue, with aligned product facts. */
+.bess-design--katalog {
+  --bess-surface: #fff;
+}
+.bess-design--katalog .bess-intro-grid {
+  min-height: 380px;
+  padding-block: 48px;
+  grid-template-columns: 1fr 1.25fr;
+}
+.bess-design--katalog .bess-title-break {
+  display: none;
+}
+.bess-product-family {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  align-items: center;
+  height: 280px;
+  overflow: hidden;
+}
+.bess-product-family > div {
+  min-width: 0;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.bess-product-family > div:not(:first-child) .bess-product-image {
+  width: 220%;
+  max-width: none;
+}
+.bess-design--katalog .bess-unit {
+  border: 1px solid var(--bess-line);
+  padding: 24px;
+  background: #fff;
+}
+.bess-design--katalog .bess-thumbnail {
+  background: transparent;
+  margin: -16px -16px 16px;
+}
+.bess-design--katalog .bess-unit-name {
+  min-height: 100px;
+}
+.bess-design--katalog .bess-unit-link {
+  padding-top: 16px;
+}
+.bess-design--katalog.is-detail .bess-intro-grid {
+  min-height: 480px;
+}
+@media (min-width: 1600px) {
+  .bess-intro-grid {
+    min-height: 600px;
+  }
+}
+@media (max-width: 1100px) and (min-width: 768px) {
+  .bess-design--antrasit .bess-unit {
+    grid-template-columns: 120px minmax(0, 1fr) 136px;
+  }
+  .bess-design--antrasit .bess-unit-link {
+    grid-column: 2/-1;
+    justify-self: start;
+  }
+}
+@media (max-width: 767px) {
+  .bess-preview-bar > .wrap {
+    display: block;
+    padding-top: 12px;
+  }
+  .bess-preview-bar nav {
+    gap: 24px;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+  .bess-preview-bar > .wrap > span {
+    font-size: 12px;
+  }
+  .bess-intro-grid,
+  .bess-design--katalog .bess-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-block: 32px;
+    min-height: 0;
+  }
+  .bess-page #main .bess-intro h1 {
+    margin: 12px 0 16px;
+  }
+  .bess-description {
+    max-width: 44ch;
+  }
+  .bess-intro .button {
+    margin-top: 24px;
+  }
+  .bess-stage-caption {
+    margin-top: 0;
+  }
+  .bess-product-stage {
+    width: 100%;
+  }
+  .bess-units {
+    padding-block: 40px;
+  }
+  .bess-section-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+  .bess-section-heading > .bess-intro-label {
+    order: 0;
+  }
+  .bess-unit-list {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .bess-thumbnail {
+    margin-bottom: 16px;
+  }
+  .bess-unit {
+    padding-bottom: 16px;
+  }
+  .bess-unit-link {
+    padding-top: 8px;
+  }
+  .bess-unit-name h3 {
+    max-width: none;
+  }
+  .bess-unit-capacity {
+    margin-top: 12px;
+  }
+  .bess-contact {
+    align-items: start;
+    flex-direction: column;
+    margin-top: 40px;
+    padding-top: 24px;
+  }
+  .bess-detail-meta {
+    margin-bottom: 16px;
+    gap: 8px 16px;
+  }
+  .is-detail .bess-units-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .bess-specifications > div {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding-block: 16px;
+  }
+  .bess-design--antrasit.is-index .bess-intro-grid {
+    padding-block: 32px 24px;
+    gap: 16px;
+  }
+  .bess-design--antrasit.is-index .bess-product-stage {
+    margin-top: 0;
+  }
+  .bess-design--antrasit .bess-stage-caption {
+    margin-top: 0;
+  }
+  .bess-design--antrasit .bess-unit {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 4px 16px;
+    padding: 20px 0;
+  }
+  .bess-design--antrasit .bess-thumbnail {
+    grid-row: span 3;
+  }
+  .bess-design--antrasit .bess-unit-capacity,
+  .bess-design--antrasit .bess-unit-link {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .bess-design--antrasit .bess-unit-link {
+    margin-top: 4px;
+  }
+  .bess-design--katalog .bess-unit {
+    padding: 20px;
+  }
+  .bess-design--katalog .bess-unit-name {
+    min-height: 0;
+  }
+  .bess-product-family {
+    height: 220px;
+  }
+  .bess-design--katalog.is-detail .bess-intro-grid {
+    min-height: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bess-unit h3 {
+    transition: color 180ms ease;
+  }
+}

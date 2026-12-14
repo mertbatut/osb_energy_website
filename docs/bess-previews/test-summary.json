@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "startTime": "2026-12-14T12:57:39.687Z",
+    "duration": 39505.109,
+    "expected": 242,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "widths": [
+    360,
+    390,
+    1280,
+    1440
+  ],
+  "bess_designs": 3,
+  "bess_pages": 12,
+  "visual_checks": 48
+}

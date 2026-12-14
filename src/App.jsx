@@ -2,7 +2,7 @@ import { useEffect, useRef, useMemo } from "react";
 import Home from "./site/Home";
 import Pages from "./site/Pages";
 import { Header, Footer, useEntrance } from "./site/Shared";
-import { resolveRoute, metadata } from "./site/routes";
+import { resolveRoute, metadata, bessPreviewHref } from "./site/routes";
 export default function App({ url }) {
   const input = url || (typeof window === "undefined" ? "/" : window.location.href);
   const route = useMemo(() => resolveRoute(input), [input]);
@@ -48,11 +48,23 @@ export default function App({ url }) {
       );
   }, [route]);
   return (
-    <div ref={rootRef} className={route.page === "ana" ? "editorial-home" : "interior-page"}>
+    <div
+      ref={rootRef}
+      className={
+        route.page === "ana"
+          ? "editorial-home"
+          : route.page === "bess"
+            ? "interior-page bess-page"
+            : "interior-page"
+      }
+    >
       <a className="skip" href="#main">
         İçeriğe geç
       </a>
-      <Header page={route.page} />
+      <Header
+        page={route.page}
+        bessHref={route.variant ? bessPreviewHref(route.variant) : undefined}
+      />
       <main id="main" tabIndex="-1">
         {route.page === "ana" ? <Home /> : <Pages route={route} />}
       </main>

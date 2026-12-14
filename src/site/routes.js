@@ -1,9 +1,19 @@
 import content from "../data/content.json";
+import products from "../data/bess.json";
+export const bessVariants = [
+  { id: "tas", label: "Açık taş" },
+  { id: "antrasit", label: "Antrasit" },
+  { id: "katalog", label: "Teknik katalog" },
+];
+export function bessPreviewHref(variant, id) {
+  return `/bess-onizleme/${variant}${id ? "/" + id : ""}`;
+}
 export const origin = "https://osbenergywebsite.vercel.app";
 export const navItems = [
   ["ana", "Ana Sayfa"],
   ["hakkimizda", "Hakkımızda"],
   ["faaliyet", "Faaliyet Alanları"],
+  ["bess", "BESS"],
   ["projeler", "Projeler"],
   ["blog", "Blog"],
   ["iletisim", "İletişim"],
@@ -14,25 +24,35 @@ const paths = {
   faaliyet: "/faaliyet-alanlari",
   projeler: "/projeler",
   blog: "/blog",
+  bess: "/bess",
   iletisim: "/iletisim",
   kvkk: "/kvkk",
   "tasarim-sistemi": "/tasarim-sistemi",
 };
 export function href(page = "ana", id) {
-  return page === "proje"
-    ? `/projeler/${id}`
-    : page === "hizmet"
-      ? `/faaliyet-alanlari/${id}`
-      : page === "yazi"
-        ? `/blog/${id}`
-        : paths[page] || "/";
+  return page === "bess" && id
+    ? `/bess/${id}`
+    : page === "proje"
+      ? `/projeler/${id}`
+      : page === "hizmet"
+        ? `/faaliyet-alanlari/${id}`
+        : page === "yazi"
+          ? `/blog/${id}`
+          : paths[page] || "/";
 }
 export function resolveRoute(input = "/") {
   const url = new URL(input, origin),
     path = url.pathname.replace(/\/$/, "") || "/";
   const query = url.searchParams;
   if (query.has("sayfa"))
-    return validate({ page: query.get("sayfa"), id: query.get("id"), type: query.get("tur") });
+    return validate({
+      page: query.get("sayfa"),
+      id: query.get("id"),
+      type: query.get("tur"),
+      variant: query.get("tasarim") || undefined,
+    });
+  const preview = path.match(/^\/bess-onizleme\/([^/]+)(?:\/([^/]+))?$/);
+  if (preview) return validate({ page: "bess", variant: preview[1], id: preview[2] || null });
   const legacy = {
     "/AboutUs": "hakkimizda",
     "/Products": "projeler",
@@ -56,10 +76,12 @@ export function resolveRoute(input = "/") {
         ? String(["/a", "/b", "/c", "/d"].indexOf(path))
         : null,
     });
-  const detail = path.match(/^\/(projeler|faaliyet-alanlari|blog)\/([^/]+)$/);
+  const detail = path.match(/^\/(projeler|faaliyet-alanlari|blog|bess)\/([^/]+)$/);
   if (detail)
     return validate({
-      page: { projeler: "proje", "faaliyet-alanlari": "hizmet", blog: "yazi" }[detail[1]],
+      page: { projeler: "proje", "faaliyet-alanlari": "hizmet", blog: "yazi", bess: "bess" }[
+        detail[1]
+      ],
       id: detail[2],
     });
   const entry = Object.entries(paths).find(([, value]) => value === path);
@@ -67,6 +89,15 @@ export function resolveRoute(input = "/") {
 }
 function validate(route) {
   const { page, id } = route;
+  if (route.variant && !bessVariants.some((design) => design.id === route.variant))
+    return { ...route, page: "404", parent: "bess" };
+  if (
+    page === "bess" &&
+    id !== null &&
+    id !== undefined &&
+    !products.some((product) => product.id === id)
+  )
+    return { ...route, page: "404", parent: "bess" };
   if (page === "proje" && !content.projects.some((p) => p.id === id))
     return { ...route, page: "404", parent: "projeler" };
   if (
@@ -79,6 +110,11 @@ function validate(route) {
 }
 export const allRoutes = [
   ...Object.values(paths),
+  ...bessVariants.flatMap((design) => [
+    bessPreviewHref(design.id),
+    ...products.map((product) => bessPreviewHref(design.id, product.id)),
+  ]),
+  ...products.map((product) => href("bess", product.id)),
   ...content.projects.map((p) => href("proje", p.id)),
   ...content.serviceCards.map((_, i) => href("hizmet", i)),
   ...content.blogs.map((_, i) => href("yazi", i)),
@@ -86,14 +122,17 @@ export const allRoutes = [
 export function metadata(route) {
   const { page, id } = route;
   const item =
-    page === "proje"
-      ? content.projects.find((p) => p.id === id)
-      : page === "hizmet"
-        ? content.pages[Number(id) + 1]
-        : page === "yazi"
-          ? content.blogs[Number(id)]
-          : null;
+    page === "bess" && id
+      ? products.find((product) => product.id === id)
+      : page === "proje"
+        ? content.projects.find((p) => p.id === id)
+        : page === "hizmet"
+          ? content.pages[Number(id) + 1]
+          : page === "yazi"
+            ? content.blogs[Number(id)]
+            : null;
   const label =
+    item?.name ||
     item?.title ||
     {
       ana: "OSB Energy Türkiye",
@@ -101,6 +140,7 @@ export function metadata(route) {
       faaliyet: "Faaliyet Alanları",
       projeler: "Projeler",
       blog: "Blog",
+      bess: "Batarya enerji depolama",
       iletisim: "İletişim",
       kvkk: "KVKK",
       "tasarim-sistemi": "Tasarım Sistemi",
@@ -112,22 +152,25 @@ export function metadata(route) {
     faaliyet: "Rüzgar, güneş, inşai proje yönetimi ve enerji nakil hattı çözümlerimiz.",
     projeler:
       "OSB Energy rüzgar ve güneş enerjisi proje arşivi. Projeleri tür ve konuma göre inceleyin.",
+    bess: "Şebeke, sanayi ve ticari tesisler için batarya enerji depolama üniteleri.",
     blog: "Enerji yatırımları ve santral işletimi üzerine OSB Energy yazıları.",
     iletisim: "OSB Energy ile projeniz hakkında görüşün: contact@osbinternational.com.",
     kvkk: "OSB Enerji Sanayi ve Ticaret A.Ş. kişisel verilerin korunması aydınlatma metni.",
   };
   return {
     title: page === "ana" ? label : label + " | OSB Energy",
-    description: (item?.text?.[0] || summaries[page] || label).slice(0, 180),
-    canonical: origin + href(page, id),
+    description: (item?.description || item?.text?.[0] || summaries[page] || label).slice(0, 180),
+    canonical: origin + (route.variant ? bessPreviewHref(route.variant, id) : href(page, id)),
     image:
       origin +
       "/" +
       (item?.image ||
         (page === "hizmet"
           ? content.serviceCards[Number(id)]?.photo
-          : "assets/hero-wind-wide.webp")),
-    noindex: page === "404" || page === "tasarim-sistemi",
+          : page === "bess"
+            ? products[0].image
+            : "assets/hero-wind-wide.webp")),
+    noindex: Boolean(route.variant) || page === "404" || page === "tasarim-sistemi",
   };
 }
 export function normalize(text) {

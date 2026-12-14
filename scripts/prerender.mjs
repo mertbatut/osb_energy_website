@@ -62,7 +62,7 @@ try {
   await fs.writeFile(
     "dist/sitemap.xml",
     `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${allRoutes
-      .filter((p) => p !== "/tasarim-sistemi")
+      .filter((p) => p !== "/tasarim-sistemi" && !p.startsWith("/bess-onizleme/"))
       .map((p) => `<url><loc>${origin}${p}</loc></url>`)
       .join("")}</urlset>`,
   );

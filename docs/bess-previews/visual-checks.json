@@ -1,0 +1,338 @@
+[
+  {
+    "width": 390,
+    "variant": "tas",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "variant": "tas",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "variant": "tas",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "variant": "tas",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "variant": "antrasit",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "variant": "antrasit",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "variant": "antrasit",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "variant": "antrasit",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "variant": "katalog",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "variant": "katalog",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "variant": "katalog",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "variant": "katalog",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "tas",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "tas",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "tas",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "tas",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "antrasit",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "antrasit",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "antrasit",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "antrasit",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "katalog",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "katalog",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "katalog",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "variant": "katalog",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "tas",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "tas",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "tas",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "tas",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "antrasit",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "antrasit",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "antrasit",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "antrasit",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "katalog",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "katalog",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "katalog",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 360,
+    "variant": "katalog",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "tas",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "tas",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "tas",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "tas",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "antrasit",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "antrasit",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "antrasit",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "antrasit",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "katalog",
+    "id": "",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "katalog",
+    "id": "konteyner",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "katalog",
+    "id": "endustriyel-kabin",
+    "errors": [],
+    "overflow": 0
+  },
+  {
+    "width": 1280,
+    "variant": "katalog",
+    "id": "ac-kabin",
+    "errors": [],
+    "overflow": 0
+  }
+]
