@@ -1,13 +1,5 @@
 import content from "../data/content.json";
 import products from "../data/bess.json";
-export const bessVariants = [
-  { id: "tas", label: "Açık taş" },
-  { id: "antrasit", label: "Antrasit" },
-  { id: "katalog", label: "Teknik katalog" },
-];
-export function bessPreviewHref(variant, id) {
-  return `/bess-onizleme/${variant}${id ? "/" + id : ""}`;
-}
 export const origin = "https://osbenergywebsite.vercel.app";
 export const navItems = [
   ["ana", "Ana Sayfa"],
@@ -49,10 +41,7 @@ export function resolveRoute(input = "/") {
       page: query.get("sayfa"),
       id: query.get("id"),
       type: query.get("tur"),
-      variant: query.get("tasarim") || undefined,
     });
-  const preview = path.match(/^\/bess-onizleme\/([^/]+)(?:\/([^/]+))?$/);
-  if (preview) return validate({ page: "bess", variant: preview[1], id: preview[2] || null });
   const legacy = {
     "/AboutUs": "hakkimizda",
     "/Products": "projeler",
@@ -89,8 +78,6 @@ export function resolveRoute(input = "/") {
 }
 function validate(route) {
   const { page, id } = route;
-  if (route.variant && !bessVariants.some((design) => design.id === route.variant))
-    return { ...route, page: "404", parent: "bess" };
   if (
     page === "bess" &&
     id !== null &&
@@ -110,10 +97,6 @@ function validate(route) {
 }
 export const allRoutes = [
   ...Object.values(paths),
-  ...bessVariants.flatMap((design) => [
-    bessPreviewHref(design.id),
-    ...products.map((product) => bessPreviewHref(design.id, product.id)),
-  ]),
   ...products.map((product) => href("bess", product.id)),
   ...content.projects.map((p) => href("proje", p.id)),
   ...content.serviceCards.map((_, i) => href("hizmet", i)),
@@ -160,7 +143,7 @@ export function metadata(route) {
   return {
     title: page === "ana" ? label : label + " | OSB Energy",
     description: (item?.description || item?.text?.[0] || summaries[page] || label).slice(0, 180),
-    canonical: origin + (route.variant ? bessPreviewHref(route.variant, id) : href(page, id)),
+    canonical: origin + href(page, id),
     image:
       origin +
       "/" +
@@ -170,7 +153,7 @@ export function metadata(route) {
           : page === "bess"
             ? products[0].image
             : "assets/hero-wind-wide.webp")),
-    noindex: Boolean(route.variant) || page === "404" || page === "tasarim-sistemi",
+    noindex: page === "404" || page === "tasarim-sistemi",
   };
 }
 export function normalize(text) {

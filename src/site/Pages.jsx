@@ -276,7 +276,7 @@ export default function Pages({ route }) {
   const { page, id } = route;
   switch (page) {
     case "bess":
-      return <Bess id={id} variant={route.variant} />;
+      return <Bess id={id} />;
     case "projeler":
       return <Catalog type={route.type} />;
     case "proje":

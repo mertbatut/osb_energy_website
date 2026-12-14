@@ -1,31 +1,9 @@
 import { useRef } from "react";
 import products from "../data/bess.json";
-import { href, bessPreviewHref, bessVariants } from "./routes";
+import { href } from "./routes";
 import { Button, Image, Modal } from "./Shared";
 import ProductVisual from "./ProductVisual";
 import "./bess.css";
-function DesignSwitcher({ variant, id }) {
-  return (
-    <aside className="bess-preview-bar" aria-label="BESS tasarım alternatifleri">
-      <div className="wrap">
-        <span>
-          BESS <span className="bess-preview-caption">/ Tasarım önizlemesi</span>
-        </span>
-        <nav aria-label="Tasarım seçimi">
-          {bessVariants.map((design) => (
-            <a
-              key={design.id}
-              href={bessPreviewHref(design.id, id)}
-              aria-current={variant === design.id ? "page" : undefined}
-            >
-              {design.label}
-            </a>
-          ))}
-        </nav>
-      </div>
-    </aside>
-  );
-}
 function ProductFacts({ product }) {
   return (
     <dl className="bess-unit-facts">
@@ -42,16 +20,12 @@ function ProductFacts({ product }) {
     </dl>
   );
 }
-export default function Bess({ id, variant }) {
-  const design = variant || "tas",
-    unit = products.find((product) => product.id === id),
-    featured = unit || products[0],
+export default function Bess({ id }) {
+  const unit = products.find((product) => product.id === id),
     dialogRef = useRef(null);
-  const productHref = (productId) =>
-    variant ? bessPreviewHref(variant, productId) : href("bess", productId);
+  const productHref = (productId) => href("bess", productId);
   return (
-    <div className={"bess-design bess-design--" + design + (unit ? " is-detail" : " is-index")}>
-      {variant && <DesignSwitcher variant={variant} id={id} />}
+    <div className={"bess-design bess-design--katalog" + (unit ? " is-detail" : " is-index")}>
       <header className="bess-intro">
         <div className="wrap bess-intro-grid">
           <div className="bess-copy">
@@ -103,23 +77,13 @@ export default function Bess({ id, variant }) {
               >
                 <ProductVisual product={unit} eager />
               </button>
-            ) : design === "katalog" ? (
+            ) : (
               <div className="bess-product-family">
                 {products.map((product) => (
                   <div key={product.id}>
                     <ProductVisual product={product} eager />
                   </div>
                 ))}
-              </div>
-            ) : (
-              <figure className="bess-visual bess-hero-image">
-                <ProductVisual product={featured} eager />
-              </figure>
-            )}
-            {!unit && design !== "katalog" && (
-              <div className="bess-stage-caption">
-                <span>{featured.category}</span>
-                <strong>{featured.capacity}</strong>
               </div>
             )}
             {unit && <p className="bess-zoom-caption">Görseli büyütmek için seçin</p>}
@@ -157,11 +121,7 @@ export default function Bess({ id, variant }) {
                       <p>{product.category}</p>
                       <h3>{product.name}</h3>
                     </div>
-                    {design === "katalog" ? (
-                      <ProductFacts product={product} />
-                    ) : (
-                      <span className="bess-unit-capacity">{product.capacity}</span>
-                    )}
+                    <ProductFacts product={product} />
                     <span className="bess-unit-link">Ürünü incele</span>
                   </a>
                 </li>

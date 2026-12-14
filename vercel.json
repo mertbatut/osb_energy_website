@@ -257,54 +257,6 @@
     {
       "source": "/bess/ac-kabin",
       "destination": "/bess/ac-kabin/index.html"
-    },
-    {
-      "source": "/bess-onizleme/tas",
-      "destination": "/bess-onizleme/tas/index.html"
-    },
-    {
-      "source": "/bess-onizleme/tas/konteyner",
-      "destination": "/bess-onizleme/tas/konteyner/index.html"
-    },
-    {
-      "source": "/bess-onizleme/tas/endustriyel-kabin",
-      "destination": "/bess-onizleme/tas/endustriyel-kabin/index.html"
-    },
-    {
-      "source": "/bess-onizleme/tas/ac-kabin",
-      "destination": "/bess-onizleme/tas/ac-kabin/index.html"
-    },
-    {
-      "source": "/bess-onizleme/antrasit",
-      "destination": "/bess-onizleme/antrasit/index.html"
-    },
-    {
-      "source": "/bess-onizleme/antrasit/konteyner",
-      "destination": "/bess-onizleme/antrasit/konteyner/index.html"
-    },
-    {
-      "source": "/bess-onizleme/antrasit/endustriyel-kabin",
-      "destination": "/bess-onizleme/antrasit/endustriyel-kabin/index.html"
-    },
-    {
-      "source": "/bess-onizleme/antrasit/ac-kabin",
-      "destination": "/bess-onizleme/antrasit/ac-kabin/index.html"
-    },
-    {
-      "source": "/bess-onizleme/katalog",
-      "destination": "/bess-onizleme/katalog/index.html"
-    },
-    {
-      "source": "/bess-onizleme/katalog/konteyner",
-      "destination": "/bess-onizleme/katalog/konteyner/index.html"
-    },
-    {
-      "source": "/bess-onizleme/katalog/endustriyel-kabin",
-      "destination": "/bess-onizleme/katalog/endustriyel-kabin/index.html"
-    },
-    {
-      "source": "/bess-onizleme/katalog/ac-kabin",
-      "destination": "/bess-onizleme/katalog/ac-kabin/index.html"
     }
   ]
 }
