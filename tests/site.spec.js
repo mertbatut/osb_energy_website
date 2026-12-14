@@ -135,19 +135,20 @@ test("mobile menu and active links", async ({ page }, testInfo) => {
   await expect(page.locator("h1")).toHaveText("Projeler");
   await expect(page.getByRole("dialog")).not.toBeVisible();
 });
-test("references pause, resume and reduced motion", async ({ page }) => {
+test("references light background and reduced motion", async ({ page }) => {
   await page.goto("/");
-  const control = page.getByRole("button", { name: "Referans animasyonunu duraklat" });
-  await control.click();
+  await expect(page.locator(".references button")).toHaveCount(0);
+  expect(
+    await page
+      .locator(".reference-track li")
+      .first()
+      .evaluate((e) => getComputedStyle(e).backgroundColor),
+  ).toBe("rgba(0, 0, 0, 0)");
+  await page.locator(".reference-window").focus();
   expect(
     await page.locator(".reference-track").evaluate((e) => getComputedStyle(e).animationPlayState),
   ).toBe("paused");
-  await page.getByRole("button", { name: "Referans animasyonunu sürdür" }).click();
-  expect(
-    await page.locator(".reference-track").evaluate((e) => getComputedStyle(e).animationPlayState),
-  ).toBe("running");
   await page.emulateMedia({ reducedMotion: "reduce" });
-  await expect(control).not.toBeVisible();
   expect(
     await page.locator(".reference-track").evaluate((e) => getComputedStyle(e).animationName),
   ).toBe("none");

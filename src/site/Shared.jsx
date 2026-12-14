@@ -279,7 +279,6 @@ const logoNames = [
   "MM Packaging",
 ];
 export function References() {
-  const [paused, setPaused] = useState(false);
   const items = logoNames.map((alt, i) => {
     const prefix = String(i + 1).padStart(2, "0") + "-";
     const key = Object.keys(logos).find((path) => path.split("/").pop().startsWith(prefix));
@@ -290,20 +289,11 @@ export function References() {
     );
   });
   return (
-    <section className={"wrap section references" + (paused ? " is-paused" : "")}>
+    <section className="wrap section references">
       <div className="reference-heading">
         <h2>Referanslar</h2>
-        <button
-          className="reference-toggle"
-          type="button"
-          aria-pressed={paused}
-          aria-label={"Referans animasyonunu " + (paused ? "sürdür" : "duraklat")}
-          onClick={() => setPaused(!paused)}
-        >
-          {paused ? "Sürdür" : "Duraklat"}
-        </button>
       </div>
-      <div className="reference-window">
+      <div className="reference-window" tabIndex={0} role="region" aria-label="Referans logoları">
         <div className="reference-track">
           <ul>{items}</ul>
           <ul aria-hidden="true">{items}</ul>

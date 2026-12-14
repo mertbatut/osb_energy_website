@@ -138,13 +138,13 @@ body {
   filter: grayscale(1) brightness(0.45);
 }
 .references .reference-track li {
-  background: #242628;
-  border-color: #343638;
+  background: transparent;
+  border: 0;
 }
 .references .reference-track img {
   max-height: none;
   padding: 8px;
-  filter: none;
+  filter: brightness(0) opacity(0.72);
 }
 .reference-track {
   will-change: transform;
@@ -282,4 +282,9 @@ button {
   #main .portfolio-tile:first-child p {
     color: #55585a;
   }
+}
+
+.references:hover .reference-track,
+.references:focus-within .reference-track {
+  animation-play-state: paused;
 }
